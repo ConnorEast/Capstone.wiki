@@ -49,13 +49,13 @@
 <h3><i>Current Equipment:</i></h3>
 <table><tr><td>
 <ul>
-<li><b><i>Router</i><b>: AX5400 WiFi 6 Router</li>
-<li><b><i>Distribution Switch</i><b>: Pre-owned Catalyst 2960-CX</li>
-<li><b><i>Server</i><b>: Dell PowerEdge R340</li>
-<li><b><i>Plug</i><b>: Kasa Smart Wifi Plug Mini</li>
-<li><b><i>VR Equipment</i><b>: Quest VR Headset</li>
-<li><b><i>VR Equipment</i><b>: Oculus Headset</li>
-<li><b><i>IOT</i><b>: Home Camera System</li>
+<li><b><i>Router</i></b>: AX5400 WiFi 6 Router</li>
+<li><b><i>Distribution Switch</i></b>: Pre-owned Catalyst 2960-CX</li>
+<li><b><i>Server</i></b>: Dell PowerEdge R340</li>
+<li><b><i>Plug</i></b>: Kasa Smart Wifi Plug Mini</li>
+<li><b><i>VR Equipment</i></b>: Quest VR Headset</li>
+<li><b><i>VR Equipment</i></b>: Oculus Headset</li>
+<li><b><i>IOT</i></b>: Home Camera System</li>
 </ul>
 
 </td></tr></table>
