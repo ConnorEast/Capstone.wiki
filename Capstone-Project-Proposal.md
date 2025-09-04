@@ -15,8 +15,8 @@
 </ul>
 <h4><i>Success Metrics:</i></h4>
 <ul>
-<li>Have a functioning network infrastructure which could be applicable as an enterprise level virtualization. See SYS350 as reference [[Sec350 WIki](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security)]</li>
-<li>Have boxes disconnected from the network for malware analysis see For330 for reference [[For330 Wiki](https://github.com/ConnorEast/Tech-Journal/wiki/For330%E2%80%90MalwareAnalysis)]. Check hashes of the malware and the image prior to running any malware.</li>
+<li>Have a functioning network infrastructure which could be applicable as an enterprise level virtualization. See SYS350 as reference <a href="https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security">Sec350 WIki</a></li>
+<li>Have boxes disconnected from the network for malware analysis see For330 for reference <a href="https://github.com/ConnorEast/Tech-Journal/wiki/For330%E2%80%90MalwareAnalysis">For330 Wiki</a>. Check hashes of the malware and the image prior to running any malware.</li>
 <li>Documentation of finding is thorough and extensive. The end goal is at least a 70 page paper on findings.</li>
 </ul>
 <h3><i>Current Equipment:</i></h3>
