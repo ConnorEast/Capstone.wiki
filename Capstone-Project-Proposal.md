@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html><body>
 <h2><b><i>Project 1:</i></b> Enterprise Ansible Deployment for Malware removal.</h2>
-<h4><i>Problem Statement:</i></h4>
+<h3><i>Problem Statement:</i></h3>
 <span> Cybercrime is on the rise, people and corporations are being affected alike,many have been stolen from and as such a solution is paramount. As technology becomes more and more prominent and the data that corporations hold becomes more and more invasive, we must learn to better protect our data. With the increase of malware written by AI continues to advance and become more complex, so too must our responses.</span>
-<h4><i>Proposed Solution:</i></h4>
+<h3><i>Proposed Solution:</i></h3>
 <span>By mixing digital forensics and cybersecurity, the goal of our project is to create a testing environment to run malware samples on. This will allow us to locate artifacts that would be left over by specific malware and potentially ansible-ize the fixes at scale for both PVE hosts and VM’s alike. After Broadcom bought Vcenter most corporations plan on changing their virtualization hosts to proxmox given it is freeware. This means a large share of this project will be both a good learning tool and an adequate job acquisition tool.</span>
-<h4><i>Scope:</i></h4>
+<h3><i>Scope:</i></h3>
 <ul>
 <li>Create an Enterprise level virtualization using proxmox including free and open source tools for. [Openwrt, Pihole, zeek, kape, browmal,  Ansible, nmap, et’all]</li>
 <li>Locate Malware samples for common attacks and or create malware for testing purposes.</li>
@@ -19,7 +19,7 @@
 <li>Have boxes disconnected from the network for malware analysis see For330 for reference [[For330 Wiki](https://github.com/ConnorEast/Tech-Journal/wiki/For330%E2%80%90MalwareAnalysis)]. Check hashes of the malware and the image prior to running any malware.</li>
 <li>Documentation of finding is thorough and extensive. The end goal is at least a 70 page paper on findings.</li>
 </ul>
-<h4><i>Current Equipment:</i></h4>
+<h3><i>Current Equipment:</i></h3>
 <table><tr><td>
 <ol>
 <li><b><i>Router:</i></b> TP-Link AX5400 WiFi 6 Router </li>
@@ -28,5 +28,10 @@
 <li><b><i>Plug:</i></b> Kasa Smart Wifi Plug Mini </li>
 </ol>
 </td></tr></table>
-
+<br><br><hr>
+<h2><b><i>Project 2:</i></b> Project 2: IOT and VR</h2>
+<h3><i>Problem Statement:</i></h3>
+<h3><i>Proposed Solution:</i></h3>
+<h3><i>Scope:</i></h3>
+<h3><i>Success Metric:</i></h3>
 </html></body>
