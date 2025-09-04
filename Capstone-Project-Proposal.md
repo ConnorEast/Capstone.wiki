@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html>
 <body>
-    <header>
+
         <h1>Enterprise Security Projects</h1>
         <p><strong>Team Members:</strong> Connor East, Seraphim Gerber, Andrei Gorlitsky</strong></p>
-    </header>
 
-    <main>
-        <section>
+
             <h2>Project 1: Enterprise Ansible Deployment for Malware Removal</h2>
 
             <h3>Problem Statement</h3>
