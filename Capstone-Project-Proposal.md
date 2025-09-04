@@ -1,14 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enterprise Security Projects | Team Documentation</title>
-</head>
+<html>
 <body>
     <header>
         <h1>Enterprise Security Projects</h1>
-        <p><strong>Team Members:</strong> Connor East, Seraphim Gerber, Andrei Gorlitsky</p>
+        <p><strong>Team Members:</strong> Connor East, Seraphim Gerber, Andrei Gorlitsky</strong></p>
     </header>
 
     <main>
