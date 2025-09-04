@@ -31,7 +31,32 @@
 <br><br><hr>
 <h2><b><i>Project 2:</i></b> Project 2: IOT and VR</h2>
 <h3><i>Problem Statement:</i></h3>
+<span>With the creation and population of IOT Devices throughout modern life; security is paramount. From online camera systems, to VR equipment there is a need for major security measures over-halling. These devices continuously transmit sensitive data over tunnels with weak authentication, unencrypted traffic, and a lack of network monitoring. As such a method of detecting abnormal behavior across IoT and VR devices is necessary</span>
 <h3><i>Proposed Solution:</i></h3>
+<span>Create network scripts to better understand IOT data transmission metrics. This would help us understand the flow of traffic. This will require us to create a baseline for each device, and apply anomaly detection during continuous monitoring</span>
 <h3><i>Scope:</i></h3>
+<ul>
+<li>Recorded baseline traffic patterns must be recorded and common protocols, transmission intervals, and cloud endpoints must be noted.</li>
+<li>Real time VR traffic must be monitored [Idle, Gaming, Streaming], Bandwidth and connection destinations must be noted.</li>
+<li>Apply server level scripts for packet capture and analysis</li>
+</ul>
 <h3><i>Success Metric:</i></h3>
+<ul>
+<li>Note and compile baseline metrics for each specified IOT device</li>
+<li>Automate traffic reports.</li>
+<li>Show adequate anomaly detection [Penetration testing]</li>
+</ul>
+<h3><i>Current Equipment:</i></h3>
+<table><tr><td>
+<ul>
+<li><b><i>Router</i><b>: AX5400 WiFi 6 Router</li>
+<li><b><i>Distribution Switch</i><b>: Pre-owned Catalyst 2960-CX</li>
+<li><b><i>Server</i><b>: Dell PowerEdge R340</li>
+<li><b><i>Plug</i><b>: Kasa Smart Wifi Plug Mini</li>
+<li><b><i>VR Equipment</i><b>: Quest VR Headset</li>
+<li><b><i>VR Equipment</i><b>: Oculus Headset</li>
+<li><b><i>IOT</i><b>: Home Camera System</li>
+</ul>
+
+</td></tr></table>
 </html></body>
