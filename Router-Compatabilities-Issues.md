@@ -2,7 +2,6 @@
 <html><body>
 <h3>Router Issues</h3>
 <span>Original Router Tech: --- Adtran 854-v6</span>
-<br>
 <span>ISP: --- Consolidated Communications</span>
 <ul>
 <li>Uses an app for all interfacing. Does not allow for web based edits</li>
@@ -11,7 +10,6 @@
 <br><hr>
 <h3>Router Fix</h3>
 <span>New Router: --- TP-Link AX5400 Wi-Fi 6 Router</span>
-<br>
 <span>ISP: --- Consolidated Communications</span>
 <ul>
 <li></li>
