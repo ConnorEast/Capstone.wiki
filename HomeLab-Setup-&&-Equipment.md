@@ -19,7 +19,7 @@
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>:</li>
-</ol></td></tr></table><br><br>
+</ol></td></tr></table><br>
 <hr>
 <h3><b><i>TP-Link Router Setup</i></b></h3>
 <span>After having issues with the original Adtran 854-v6 router which was used prior to lab setup, it was decided to swap over to a TP-link router. See the "Current Equipment" section for the specs. In order to setup this router I unplugged the previous router from the modem and went through the basic setup. The major points to note on the setup section are; manual setup of dhcp occured, MAC address copying was applied at the hardware level, DNS was setup manually, et;all. Outside of that the new mac address needed to get added to the ISP routing database for proper network connectivity.</span>
@@ -39,7 +39,7 @@
 <span><b><i>Step 10</i></b>: Once ROMMON has restarted use the command “copy xmodem: flash:<Insert-Bin-File>”</span><br><br>
 <span><b><i>Step 11</i></b>: Next go to File > Transfer > XMODEM > and select the bin file downloaded to your system.</span><br><br>
 <span><b><i>Step 12</i></b>: Once the download has finished, Step 13: Use the command “boot flash:<Bin-File-Name>.bin” and hit enter. Your Switch should now be reset to default.</span>
-</td></tr></table><br><hr>
+</td></tr></table><hr>
 <h3><b><i>IDRAC Password Reset</i></b></h3>
 <span>The document housing the IDRAC password was unable to be found as such it was needed to use the bios to reset the password. Below arereset the BAUD rate to 9600 and use the “reset” command.</span><br><br>
 <table><tr><td>
@@ -49,7 +49,7 @@
 <span><b><i>Step 4</i></b>: On your Laptop check which port the COM system is being used by going to the device manager.</span><br><br>
 <span><b><i>Step 5</i></b>: Locate “Change password” and insert the new password you wish to use.</span><br><br>
 <span><b><i>Step 6</i></b>:Restart the server</span><br><br>
-</td></tr></table><br><hr>
+</td></tr></table><hr>
 <h3><b><i>ProxMox Installation</i></b></h3>
 <span>Below is the installation steps taken, on the DellR430 Server, to install proxmox onto the bare metal server</span><br><br>
 <table><tr><td>
@@ -62,7 +62,7 @@
 <span><b><i>Step 7</i></b>: Select “Next Boot” > “Virtual CD/DVD/ISO”</span><br><br>
 <span><b><i>Step 8</i></b>: Select “Power” > “Cold Boot”</span><br><br>
 <span><b><i>Step 9</i></b>: Go through the setup of Proxmox and log in using the “root” account and your preset password</span><br><br>
-</td></tr></table><br><hr>
+</td></tr></table><hr>
 <h3><b><i>Server Networking Fix</i></b></h3>
 <span>Upon the completion of the server setup, It was realized that a incorrect network had been assigned. The network being that of 192.168.100.X where the actual network should have been 192.168.40.X; this consequently had the effect of the team being unable to access the Proxmox portal from any internally connect device. Below are the steps used to fix the issue.</span><br><br>
 <table><tr><td>
@@ -71,7 +71,7 @@
 <span><b><i>Step 3</i></b>: Use insert mode to change the “IP”, “Subnet” & “Gateway”.</span><br><br>
 <span><b><i>Step 4</i></b>: Write to the interface document; then use “vi /etc/hosts”</span><br><br>
 <span><b><i>Step 5</i></b>: Change the IP address of the host equal to the IP set in the interfaces document.</span><br><br>
-</td></tr></table><br><hr>
+</td></tr></table><hr>
 
 
 
