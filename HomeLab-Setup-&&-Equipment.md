@@ -40,6 +40,31 @@
 <span><b><i>Step 11</i></b>: Next go to File > Transfer > XMODEM > and select the bin file downloaded to your system.</span><br><br>
 <span><b><i>Step 12</i></b>: Once the download has finished, Step 13: Use the command “boot flash:<Bin-File-Name>.bin” and hit enter. Your Switch should now be reset to default.</span>
 </td></tr></table><br><hr>
+<h3><b><i>IDRAC Password Reset</i></b></h3>
+<span>The document housing the IDRAC password was unable to be found as such it was needed to use the bios to reset the password. Below arereset the BAUD rate to 9600 and use the “reset” command.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Go to Bios by hitting F2 on boot.</span><br><br>
+<span><b><i>Step 2</i></b>: Select IDRAC Settings</span><br><br>
+<span><b><i>Step 3</i></b>: wait for loading to complete and select “User Configuration”.</span><br><br>
+<span><b><i>Step 4</i></b>: On your Laptop check which port the COM system is being used by going to the device manager.</span><br><br>
+<span><b><i>Step 5</i></b>: Locate “Change password” and insert the new password you wish to use.</span><br><br>
+<span><b><i>Step 6</i></b>:Restart the server</span><br><br>
+</td></tr></table><br><hr>
+<h3><b><i>ProxMox Installation</i></b></h3>
+<span>Below is the installation steps taken, on the DellR430 Server, to install proxmox onto the bare metal server</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Access IDRAC portal</span><br><br>
+<span><b><i>Step 2</i></b>: Enter virtualized terminal [Requires Java installation]</span><br><br>
+<span><b><i>Step 3</i></b>: Enter the “LifeCycle Controller”.</span><br><br>
+<span><b><i>Step 4</i></b>: Select “Virtual Media” > “Connect ISO”; </span><br><br>
+<span><b><i>Step 5</i></b>: Select “Virtual Media” > “Map CD/DVD”</span><br><br>
+<span><b><i>Step 6</i></b>: Select Browse, locate the downloaded ISO file, Select “Map Device”</span><br><br>
+<span><b><i>Step 7</i></b>: Select “Next Boot” > “Virtual CD/DVD/ISO”</span><br><br>
+<span><b><i>Step 8</i></b>: Select “Power” > “Cold Boot”</span><br><br>
+<span><b><i>Step 9</i></b>: Go through the setup of Proxmox and log in using the “root” account and your preset password</span><br><br>
+</td></tr></table><br><hr>
+
+
 
 
 
