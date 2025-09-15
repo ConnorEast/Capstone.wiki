@@ -25,7 +25,7 @@
 <span>After having issues with the original Adtran 854-v6 router which was used prior to lab setup, it was decided to swap over to a TP-link router. See the "Current Equipment" section for the specs. In order to setup this router I unplugged the previous router from the modem and went through the basic setup. The major points to note on the setup section are; manual setup of dhcp occured, MAC address copying was applied at the hardware level, DNS was setup manually, et;all. Outside of that the new mac address needed to get added to the ISP routing database for proper network connectivity.</span>
 <hr>
 <h3><b><i>Catalyst 2960 Factory Reset</i></b></h3>
-<span>two switches were donated for this project by a third party as the switches had reached their end of life sequence. For this project That meant the Switches needed to be factory reset to remove any and all left over stored data. The boot menu had to be paused and the flash disk had to be replaced. Below are the steps used to do this. </span><br>
+<span>two switches were donated for this project by a third party as the switches had reached their end of life sequence. For this project That meant the Switches needed to be factory reset to remove any and all left over stored data. The boot menu had to be paused and the flash disk had to be replaced. Below are the steps used to do this. </span><br><br>
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Hold the mode button, during startup, until the flashing yellow light turns green.</span><br><br>
 <span><b><i>Step 2</i></b>: On your laptop, download a terminal emulator such as Tera Tera.</span><br><br>
