@@ -9,18 +9,37 @@
 <li>Fog server creation and golden image hash integrity checks.</li>
 <li>More if Applicable.</li>
 <br><hr>
-<h3>Current Equipment</h3>
+<h3><b><i>Current Equipment</i></b></h3>
 <table><tr><td><ol>
-<li><b>Router</b>:</li>
-<li><b>Distribution Switch</b>:</li>
-<li><b>Server</b>:</li>
-<li><b>Plug</b>:</li>
+<li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
+<li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
+<li><b>Server</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>:</li>
 </ol></td></tr></table>
 <hr>
+<h3><b><i>TP-Link Router Setup</i></b></h3>
+<span>After having issues with the original Adtran 854-v6 router which was used prior to lab setup, it was decided to swap over to a TP-link router. See the "Current Equipment" section for the specs. In order to setup this router I unplugged the previous router from the modem and went through the basic setup. The major points to note on the setup section are; manual setup of dhcp occured, MAC address copying was applied at the hardware level, DNS was setup manually, et;all. Outside of that the new mac address needed to get added to the ISP routing database for proper network connectivity.</span>
+<hr>
+<h3><b><i>Catalyst 2960 Factory Reset</i></b></h3>
+<span>two switches were donated for this project by a third party as the switches had reached their end of life sequence. For this project That meant the Switches needed to be factory reset to remove any and all left over stored data. The boot menu had to be paused and the flash disk had to be replaced. Below are the steps used to do this. </span>
+<table><tr><td><pre>
+Step 1: Hold the mode button, during startup, until the flashing yellow light turns green.
+Step 2: On your laptop, download a terminal emulator such as Tera Tera.
+Step 3: Use a Console to USB cable, connected via the terminal port on the switch, between the laptop and the Server.
+Step 4: On your Laptop check which port the COM system is being used by going to the device manager.
+Step 5: When Tera Term is open a popup asking for TCP/IP or Serial will appear. Click the radio box next to Serial and input the Com port used via the console cable.
+Step 6: On the Rommos Terminal use the command “format flash:”
+Step 7: On the terminal use the “dir flash” command.
+Step 8: Create a Cisco account and download the current .bin file for your switch. You can find the one for my system located [here](https://software.cisco.com/download/home/286282780/type/280805680/release/15.2.7E10).
+Step 9: In the ROMMON use the command “set BAUD 115200” and do the same for Tera Term then use the “reset” command to restart the switch to its new configuration
+Step 10: Once ROMMON has restarted use the command “copy xmodem: flash:<Insert-Bin-File>”
+Step 11: Next go to File > Transfer > XMODEM > and select the bin file downloaded to your system.
+Step 12: Once the download has finished, Step 13: Use the command “boot flash:<Bin-File-Name>.bin” and hit enter. Your Switch should now be reset to default.
+</pre></td></tr></table>
 
 
 
