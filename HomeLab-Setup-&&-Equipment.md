@@ -63,7 +63,15 @@
 <span><b><i>Step 8</i></b>: Select “Power” > “Cold Boot”</span><br><br>
 <span><b><i>Step 9</i></b>: Go through the setup of Proxmox and log in using the “root” account and your preset password</span><br><br>
 </td></tr></table><br><hr>
-
+<h3><b><i>Server Networking Fix</i></b></h3>
+<span>Upon the completion of the server setup, It was realized that a incorrect network had been assigned. The network being that of 192.168.100.X where the actual network should have been 192.168.40.X; this consequently had the effect of the team being unable to access the Proxmox portal from any internally connect device. Below are the steps used to fix the issue.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Log into your Proxmox Server using the root account;</span><br><br>
+<span><b><i>Step 2</i></b>: Use the following command: “vi /etc/network/interfaces”;</span><br><br>
+<span><b><i>Step 3</i></b>: Use insert mode to change the “IP”, “Subnet” & “Gateway”.</span><br><br>
+<span><b><i>Step 4</i></b>: Write to the interface document; then use “vi /etc/hosts”</span><br><br>
+<span><b><i>Step 5</i></b>: Change the IP address of the host equal to the IP set in the interfaces document.</span><br><br>
+</td></tr></table><br><hr>
 
 
 
