@@ -125,13 +125,54 @@ iface vmbr1 inet static
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Download openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz</pre><br><br>
 <span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</pre><br>
-<pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre><br><br>
+<pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre><br>
 <span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</pre><br>
 <pre><i>--- “cd /var/lib/vz/template/”</i></span>
 <pre><i>--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”</i></pre>
 <pre><i>--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”</i></pre>
 <pre><i>--- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
-</i></pre><br><br>
-<span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br>
+</i></pre><br>
+<span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br></td></tr></table>
+
+<h3><b><i>AD Intergration</i></b></h3>
+<span>Active Directory Implementation comes in three sections. First is the setup of the Realm itself. Then the synchronization of the AD environment. Finally the implementation of Group policies in order to control permissions.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: On Proxmox go to “Datacenter > Realms”</span><br><br>
+<span><b><i>Step 2</i></b>: Select “Add” located in the top left hand corner</span><br><br>
+<span><b><i>Step 3</i></b>: On the “general” page set the following:</span><br>
+<i><pre>
+— Realm: “east”
+— Domain: “east.local”
+— Server: “192.168.100.3”
+— Fallback Server: [insert secondary AD IP]
+</pre></i><br>
+<span><b><i>Step 4</i></b>: On the page “sync options” set the following:</span><br>
+<i><pre>
+— Bind User: “CN=proxmoxsync,CN=Users,DC=east,DC=local”
+— Password: “[Insert User Password]”
+— Scope: “Users and Groups”
+</pre></i>
+<span><b><i>Step 5</i></b>: Select “Add” in the bottom right-hand corner</span><br><br>
+<span><b><i>Step 6</i></b>: Your new Realm should have been added. Select it and hit the Sync Button</span><br><br>
+</td></tr></table>
+
+<h3><b><i>Pi-Hole Installation</i></b></h3>
+<span>The purpose of a pihole device is for use as a DNS sinkhole. Essentially it takes known malicious domains and only allows specific activity to enter the network. To begin I created a Kali linux VM located on the 192.168.100.X/24 Network. Originally this box was going to be rocky linux and was planned to be domain joined; however, due to an impromptu network issue I decided to scrap that in favor of Kali Linux. The first necessary step on this box was to add the newest kali GPG keys to the system as I was running an older ISO version; below are the steps used.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>:  Open command prompt and run the following commands to fix apt installer issues. Required prior to Pihole Installation starting on Step 2.</span><br>
+<i><pre>
+— curl -fsSL https://archive.kali.org/archive-key.asc -o kali-archive-key.asc
+— sudo gpg --dearmor < kali-archive-key.asc | sudo tee /etc/apt/trusted.gpg.d/kali-archive-keyring.gpg > /dev/null
+— sudo apt clean
+— sudo apt update & sudo apt upgrade
+</pre></i><br>
+<span><b><i>Step 2</i></b>: Once the packages have been updated run the following commands:</span><br>
+<i><pre>curl -sSL https://install.pi-hole.net | bash</pre></i>
+<span><b><i>Step 3</i></b>: Continue through general setup steps [Assign DNS to your firewall]</span><br><br>
+<span><b><i>Step 4</i></b>: Reset your Pi-Hole password using the following command:</span><br>
+<i><pre>— sudo pihole setpassword ‘[Insert_Password]’</pre></i>
+<span><b><i>Step 5</i></b>: Access the Web Terminal [http://192.168.100.2:80/admin]</span><br><br>
+<span><b><i>Step 6</i></b>: Disable Query Logging at “GUI > settings > system”</span><br><br>
+</td></tr></table>
 
 </body></html>
