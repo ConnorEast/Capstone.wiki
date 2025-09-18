@@ -95,7 +95,7 @@
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Select “[Proxmox-Instance] > Shell” and use the command “ vi /etc/network/interfaces”</span><br><br>
 <span><b><i>Step 2</i></b>: Insert the following code underneath your main networks section [VMBR0] using insert mode.</span><br><br>
-
+</td><td>hell</td><td>
 <span><b><i>Step 3</i></b>: </span><br><br>
 <span><b><i>Step 4</i></b>: </span><br><br>
 <span><b><i>Step 5</i></b>: </span><br><br>
