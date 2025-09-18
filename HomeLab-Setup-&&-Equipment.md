@@ -128,8 +128,8 @@ iface vmbr1 inet static
 <pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre><br><br>
 <span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</pre><br>
 <pre><i>--- “cd /var/lib/vz/template/”</i></span>
-<pre><i>--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”</i></pre><br>
-<pre><i>--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”</i></pre><br>
+<pre><i>--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”</i></pre>
+<pre><i>--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”</i></pre>
 <pre><i>--- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
 </i></pre><br><br>
 <span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br>
