@@ -124,9 +124,9 @@ iface vmbr1 inet static
 <span>OpenWRT is a customizable open source linux distribution used in devices such as routers. OpenWRT allows for full writability and management which means it allows the user to tailor their devices to their needs. Below are the steps required to install the image on your Proxmox Server</span><br><br>
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Download openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz</span><br><br>
-<span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</span><br>
+<span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</span>
 <pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre>
-<span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</pre><br>
+<span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</pre>
 <pre><i>--- “cd /var/lib/vz/template/”
 --- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”
 --- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”
@@ -139,14 +139,14 @@ iface vmbr1 inet static
 <table><tr><td>
 <span><b><i>Step 1</i></b>: On Proxmox go to “Datacenter > Realms”</span><br><br>
 <span><b><i>Step 2</i></b>: Select “Add” located in the top left hand corner</span><br><br>
-<span><b><i>Step 3</i></b>: On the “general” page set the following:</span><br>
+<span><b><i>Step 3</i></b>: On the “general” page set the following:</span>
 <i><pre>
 — Realm: “east”
 — Domain: “east.local”
 — Server: “192.168.100.3”
 — Fallback Server: [insert secondary AD IP]
 </pre></i>
-<span><b><i>Step 4</i></b>: On the page “sync options” set the following:</span><br>
+<span><b><i>Step 4</i></b>: On the page “sync options” set the following:</span>
 <i><pre>
 — Bind User: “CN=proxmoxsync,CN=Users,DC=east,DC=local”
 — Password: “[Insert User Password]”
@@ -159,17 +159,17 @@ iface vmbr1 inet static
 <h3><b><i>Pi-Hole Installation</i></b></h3>
 <span>The purpose of a pihole device is for use as a DNS sinkhole. Essentially it takes known malicious domains and only allows specific activity to enter the network. To begin I created a Kali linux VM located on the 192.168.100.X/24 Network. Originally this box was going to be rocky linux and was planned to be domain joined; however, due to an impromptu network issue I decided to scrap that in favor of Kali Linux. The first necessary step on this box was to add the newest kali GPG keys to the system as I was running an older ISO version; below are the steps used.</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>:  Open command prompt and run the following commands to fix apt installer issues. Required prior to Pihole Installation starting on Step 2.</span><br>
+<span><b><i>Step 1</i></b>:  Open command prompt and run the following commands to fix apt installer issues. Required prior to Pihole Installation starting on Step 2.</span>
 <i><pre>
 — curl -fsSL https://archive.kali.org/archive-key.asc -o kali-archive-key.asc
 — sudo gpg --dearmor < kali-archive-key.asc | sudo tee /etc/apt/trusted.gpg.d/kali-archive-keyring.gpg > /dev/null
 — sudo apt clean
 — sudo apt update & sudo apt upgrade
 </pre></i>
-<span><b><i>Step 2</i></b>: Once the packages have been updated run the following commands:</span><br>
+<span><b><i>Step 2</i></b>: Once the packages have been updated run the following commands:</span>
 <i><pre>curl -sSL https://install.pi-hole.net | bash</pre></i>
 <span><b><i>Step 3</i></b>: Continue through general setup steps [Assign DNS to your firewall]</span><br><br>
-<span><b><i>Step 4</i></b>: Reset your Pi-Hole password using the following command:</span><br>
+<span><b><i>Step 4</i></b>: Reset your Pi-Hole password using the following command:</span>
 <i><pre>— sudo pihole setpassword ‘[Insert_Password]’</pre></i>
 <span><b><i>Step 5</i></b>: Access the Web Terminal [http://192.168.100.2:80/admin]</span><br><br>
 <span><b><i>Step 6</i></b>: Disable Query Logging at “GUI > settings > system”</span><br><br>
