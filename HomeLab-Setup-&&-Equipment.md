@@ -73,7 +73,52 @@
 <span><b><i>Step 5</i></b>: Change the IP address of the host equal to the IP set in the interfaces document.</span><br><br>
 </td></tr></table><hr>
 
+<h3><b><i>General Maintenance</i></b></h3>
+<span>This section is for all of the general edits used which are not 100% necessary for the environment to function. This is a minor sect however, it can be quite useful to complete.</span><br><br>
+<table><tr><td>
+<span><b><i>General PMI</i></b>: Disable enterprise license and install the non-instruction version. Go to “[server-instance] > updates > repositories” Disable “pve-enterprise” from the drop down. Select “Add” Select “no subscription” from the repositories section and hit add.</span><br><br>
+<span><b><i>General 2</i></b>: Go to “Datacenter > Pools” and select Create. From here create any and all necessary pools. These will be used for box organization and as such I have labeled them according to box type [IE: “Linux”, “Windows”, “Firewalls”, “Etc”].</span><br><br>
+<span><b><i>General 3</i></b>: Download ISO’s from the following location:</span><br><br>
+<ul><li><a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025">Windows Server 2019</a></li>
+<li><a href="https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers#installation"></a>Windows Virtio Drivers</li>
+<li><a href="https://www.microsoft.com/en-us/software-download/"></a>Windows instance 11 or 10</li>
+<li><a href="https://www.centos.org/download/"></a>Centos Linux</li>
+<li><a href="https://ubuntu.com/download"></a>Ubuntu Linux</li>
+<li><a href="http://vyos.net/get/nightly-builds/"></a>Vyos</li>
+<li><a href="https://downloads.openwrt.org/releases/24.10.1/targets/x86/64/"></a>OpenWrt</li>
+</ul>
+<span><b><i>Step 4</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: </span><br><br>
+</td></tr></table><hr>
 
+<h3><b><i>Network Creation Proxmox</i></b></h3>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Select “[Proxmox-Instance] > Shell” and use the command “ vi /etc/network/interfaces”</span><br><br>
+<span><b><i>Step 2</i></b>: Insert the following code underneath your main networks section [VMBR0] using insert mode.</span><br><br>
 
+<span><b><i>Step 3</i></b>: </span><br><br>
+<span><b><i>Step 4</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: </span><br><br>
+</td></tr></table><hr>
+
+<h3><b><i></i></b></h3>
+<span>.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>:</span><br><br>
+<span><b><i>Step 2</i></b>: </span><br><br>
+<span><b><i>Step 3</i></b>: </span><br><br>
+<span><b><i>Step 4</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: </span><br><br>
+</td></tr></table><hr>
+
+<h3><b><i></i></b></h3>
+<span>.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>:</span><br><br>
+<span><b><i>Step 2</i></b>: </span><br><br>
+<span><b><i>Step 3</i></b>: </span><br><br>
+<span><b><i>Step 4</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: </span><br><br>
+</td></tr></table><hr>
 
 </body></html>
