@@ -95,10 +95,20 @@
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Select “[Proxmox-Instance] > Shell” and use the command “ vi /etc/network/interfaces”</span><br><br>
 <span><b><i>Step 2</i></b>: Insert the following code underneath your main networks section [VMBR0] using insert mode.</span><br><br>
-</td><td>hell</td><td>
-<span><b><i>Step 3</i></b>: </span><br><br>
-<span><b><i>Step 4</i></b>: </span><br><br>
-<span><b><i>Step 5</i></b>: </span><br><br>
+</td></tr><tr><td>
+<i><pre>
+auto vmbr1 
+iface vmbr1 inet static 
+         address 10.10.10.1 
+         netmask 255.255.255.0 
+         bridge_ports none 
+         bridge_stp off
+         bridge_fd 0 
+
+</pre></i>
+</td></tr><tr><td>
+<span><b><i>Step 3</i></b>: Save the document by hitting the ESC key and typing “:wq”</span><br><br>
+<span><b><i>Step 4</i></b>: Create a VM and assign the Newly created network adapter.</span><br><br>
 </td></tr></table><hr>
 
 <h3><b><i></i></b></h3>
