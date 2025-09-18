@@ -123,15 +123,15 @@ iface vmbr1 inet static
 <h3><b><i>OpenWRT Installation</i></b></h3>
 <span>OpenWRT is a customizable open source linux distribution used in devices such as routers. OpenWRT allows for full writability and management which means it allows the user to tailor their devices to their needs. Below are the steps required to install the image on your Proxmox Server</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>: Download openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz</pre><br><br>
-<span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</pre><br>
-<pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre><br>
+<span><b><i>Step 1</i></b>: Download openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz</span><br><br>
+<span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</span><br>
+<pre><i>scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template</i></pre>
 <span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</pre><br>
-<pre><i>--- “cd /var/lib/vz/template/”</i></span>
-<pre><i>--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”</i></pre>
-<pre><i>--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”</i></pre>
-<pre><i>--- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
-</i></pre><br>
+<pre><i>--- “cd /var/lib/vz/template/”
+--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”
+--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”
+--- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
+</i></pre>
 <span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br></td></tr></table>
 
 <h3><b><i>AD Intergration</i></b></h3>
@@ -145,7 +145,7 @@ iface vmbr1 inet static
 — Domain: “east.local”
 — Server: “192.168.100.3”
 — Fallback Server: [insert secondary AD IP]
-</pre></i><br>
+</pre></i>
 <span><b><i>Step 4</i></b>: On the page “sync options” set the following:</span><br>
 <i><pre>
 — Bind User: “CN=proxmoxsync,CN=Users,DC=east,DC=local”
@@ -165,7 +165,7 @@ iface vmbr1 inet static
 — sudo gpg --dearmor < kali-archive-key.asc | sudo tee /etc/apt/trusted.gpg.d/kali-archive-keyring.gpg > /dev/null
 — sudo apt clean
 — sudo apt update & sudo apt upgrade
-</pre></i><br>
+</pre></i>
 <span><b><i>Step 2</i></b>: Once the packages have been updated run the following commands:</span><br>
 <i><pre>curl -sSL https://install.pi-hole.net | bash</pre></i>
 <span><b><i>Step 3</i></b>: Continue through general setup steps [Assign DNS to your firewall]</span><br><br>
