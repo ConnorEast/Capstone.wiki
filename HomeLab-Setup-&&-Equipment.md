@@ -111,24 +111,27 @@ iface vmbr1 inet static
 <span><b><i>Step 4</i></b>: Create a VM and assign the Newly created network adapter.</span><br><br>
 </td></tr></table><hr>
 
-<h3><b><i></i></b></h3>
-<span>.</span><br><br>
+<h3><b><i>ISO Implementation</i></b></h3>
+<span>This section goes through the process for installing ISO images to Proxmox. ISOs, a system copy/archival file, are necessary for the creation of any VM in Proxmox. Specific ISO’s relate to the manufacturer [Windows, Linux, Mac, et;all]</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>:</span><br><br>
-<span><b><i>Step 2</i></b>: </span><br><br>
-<span><b><i>Step 3</i></b>: </span><br><br>
-<span><b><i>Step 4</i></b>: </span><br><br>
-<span><b><i>Step 5</i></b>: </span><br><br>
+<span><b><i>Step 1</i></b>: under datacenter select“ [server-instance] > local([server-instance])”.</span><br><br>
+<span><b><i>Step 2</i></b>: Under “local” locate the button labeled “ISO images” and select “upload”.</span><br><br>
+<span><b><i>Step 3</i></b>: On the popup labeled “upload” select the file path to the ISO you wish to transfer.</span><br><br>
+<span><b><i>Step 4</i></b>: Wait for the upload to complete before continuing this process until all the iso’s have been downloaded to the server.</span><br><br>
 </td></tr></table><hr>
 
-<h3><b><i></i></b></h3>
-<span>.</span><br><br>
+<h3><b><i>OpenWRT Installation</i></b></h3>
+<span>OpenWRT is a customizable open source linux distribution used in devices such as routers. OpenWRT allows for full writability and management which means it allows the user to tailor their devices to their needs. Below are the steps required to install the image on your Proxmox Server</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>:</span><br><br>
-<span><b><i>Step 2</i></b>: </span><br><br>
-<span><b><i>Step 3</i></b>: </span><br><br>
-<span><b><i>Step 4</i></b>: </span><br><br>
-<span><b><i>Step 5</i></b>: </span><br><br>
-</td></tr></table><hr>
+<span><b><i>Step 1</i></b>: Download openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz</span><br><br>
+<span><b><i>Step 2</i></b>: SCP the file from your device to your proxmox server.</span><br>
+<span><i>--- “scp openwrt-24.10.1-x86-64-generic-ext4-combined-efi.img.gz root@[IP of PVE]:/var/lib/vz/template”</i></span><br><br>
+<span><b><i>Step 3</i></b>: From the proxmox terminal run the following commands</span><br>
+<span><i>--- “cd /var/lib/vz/template/”</i></span>
+<span><i>--- gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img.gz”</i></span><br>
+<span><i>--- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”</i></span><br>
+<span><i>--- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
+</i></span><br><br>
+<span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br>
 
 </body></html>
