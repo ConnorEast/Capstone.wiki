@@ -18,7 +18,7 @@
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
-<li><b>Tunnel</b>:</li>
+<li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
 </ol></td></tr></table><br>
 <hr>
 <h3><b><i>TP-Link Router Setup</i></b></h3>
