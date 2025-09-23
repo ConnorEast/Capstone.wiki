@@ -45,10 +45,10 @@
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Go to Bios by hitting F2 on boot.</span><br><br>
 <span><b><i>Step 2</i></b>: Select IDRAC Settings</span><br><br>
-<span><b><i>Step 3</i></b>: wait for loading to complete and select “User Configuration”.</span><br><br>
+<span><b><i>Step 3</i></b>: Wait for loading to complete and select “User Configuration”.</span><br><br>
 <span><b><i>Step 4</i></b>: On your Laptop check which port the COM system is being used by going to the device manager.</span><br><br>
 <span><b><i>Step 5</i></b>: Locate “Change password” and insert the new password you wish to use.</span><br><br>
-<span><b><i>Step 6</i></b>:Restart the server</span><br><br>
+<span><b><i>Step 6</i></b>: Restart the server</span><br><br>
 </td></tr></table><hr>
 <h3><b><i>ProxMox Installation</i></b></h3>
 <span>Below is the installation steps taken, on the DellR430 Server, to install proxmox onto the bare metal server</span><br><br>
@@ -114,7 +114,7 @@ iface vmbr1 inet static
 <h3><b><i>ISO Implementation</i></b></h3>
 <span>This section goes through the process for installing ISO images to Proxmox. ISOs, a system copy/archival file, are necessary for the creation of any VM in Proxmox. Specific ISO’s relate to the manufacturer [Windows, Linux, Mac, et;all]</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>: under datacenter select“ [server-instance] > local([server-instance])”.</span><br><br>
+<span><b><i>Step 1</i></b>: Under datacenter select“ [server-instance] > local([server-instance])”.</span><br><br>
 <span><b><i>Step 2</i></b>: Under “local” locate the button labeled “ISO images” and select “upload”.</span><br><br>
 <span><b><i>Step 3</i></b>: On the popup labeled “upload” select the file path to the ISO you wish to transfer.</span><br><br>
 <span><b><i>Step 4</i></b>: Wait for the upload to complete before continuing this process until all the iso’s have been downloaded to the server.</span><br><br>
