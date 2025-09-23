@@ -3,7 +3,7 @@
 <h3><b><i>Project Description</i></b></h3>
 <span>This project encompasses a college capstone for better moderation and deployments of a ProxMox based environment. The plan is for the creation of an enterprise level virtualization environment in which scripts can be natively run to make deployments simpler, manage traffic, and fix environmental issues [Such as malware distribution on the network]. Ansible will be used for both the PVE host's and VM's alike. This project was created following Broadcoms aquisition of Vcenter, subsequently increasing the costs for colleges all over the world. ProxMox, being a free open-source alteernative, seemed to be an adequate replacement and as such we want to make it simpler for the user. </span>
 <br><h4>Scope</h4><ul>
-<li>Enterprise virtualization setup using openwrt,pihole, zeek, cape, browmal, ansible, nmap, and other free/opensource tools.</li>
+<li>Enterprise virtualization setup using openwrt, pihole, zeek, cape, browmal, ansible, nmap, and other free/opensource tools.</li>
 <li>Malware artifact collection and documentation</li>
 <li>Ansibilization of deployment scripts, network fixes, and other major service checks</li>
 <li>Fog server creation and golden image hash integrity checks.</li>
@@ -25,7 +25,7 @@
 <span>After having issues with the original Adtran 854-v6 router which was used prior to lab setup, it was decided to swap over to a TP-link router. See the "Current Equipment" section for the specs. In order to setup this router I unplugged the previous router from the modem and went through the basic setup. The major points to note on the setup section are; manual setup of dhcp occured, MAC address copying was applied at the hardware level, DNS was setup manually, et;all. Outside of that the new mac address needed to get added to the ISP routing database for proper network connectivity.</span>
 <br><hr>
 <h3><b><i>Catalyst 2960 Factory Reset</i></b></h3>
-<span>two switches were donated for this project by a third party as the switches had reached their end of life sequence. For this project That meant the Switches needed to be factory reset to remove any and all left over stored data. The boot menu had to be paused and the flash disk had to be replaced. Below are the steps used to do this. </span><br><br>
+<span>Two switches were donated for this project by a third party as the switches had reached their end of life sequence. For this project That meant the Switches needed to be factory reset to remove any and all left over stored data. The boot menu had to be paused and the flash disk had to be replaced. Below are the steps used to do this. </span><br><br>
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Hold the mode button, during startup, until the flashing yellow light turns green.</span><br><br>
 <span><b><i>Step 2</i></b>: On your laptop, download a terminal emulator such as Tera Tera.</span><br><br>
