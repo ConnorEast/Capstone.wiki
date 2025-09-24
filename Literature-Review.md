@@ -4,43 +4,45 @@
 <table><tr><th>Tool</th><th>Description</th></tr>
 <tr><td><b>Terraform</b>:</td>
 <td><ul>
-<li>Terraform, the de facto lead in IaC tech, allows for the application of HCL, hashicorp configuration language to define infrastructure as code. The tool itself is useful for automation as long as the required API key has been installed into it. One of the main reasons provided for use of the tool is to cut down on user inaccuracies <a href="https://spacelift.io/blog/terraform-infrastructure-as-code">[1]</a>. Some well known API connections being AWS, Azure, GCP, Kubernetes, Helm, Github, Splunk, and DataDog <a href="https://developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code">[2]</a>. The reason this tool was researched is due to its similarities with Ansible. A tool which will be used in our environment. Similarities include the fact both are agentless, both use ssh to perform configuration, and both are considered masterless. The tools themselves are similar outside of language, syntax, and their default approach a href="https://spacelift.io/blog/ansible-vs-terraform">[3]</a>. One thing to note is that companies will often use both in tandem.</li>
+<li>Terraform, the de facto lead in IaC tech, allows for the application of HCL, hashicorp configuration language to define infrastructure as code. The tool itself is useful for automation as long as the required API key has been installed into it. One of the main reasons provided for use of the tool is to cut down on user inaccuracies <a href="https://spacelift.io/blog/terraform-infrastructure-as-code">[1]</a>. Some well known API connections being AWS, Azure, GCP, Kubernetes, Helm, Github, Splunk, and DataDog <a href="https://developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code">[2]</a>. The reason this tool was researched is due to its similarities with Ansible. A tool which will be used in our environment. Similarities include the fact both are agentless, both use ssh to perform configuration, and both are considered masterless. The tools themselves are similar outside of language, syntax, and their default approach <a href="https://spacelift.io/blog/ansible-vs-terraform">[3]</a>. One thing to note is that companies will often use both in tandem.</li>
 </ul></td></tr>
 <tr><td><b>Pulumi</b></td>
 <td><ul>
-<li></li>
+<li>Pulumi, is an open source IAC used to define, deploy and manage cloud based deployments using multiple coding languages. You can use TypeScript, Python, C#,Go,F# and Java <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/choose-iac-tool/pulumi.html">[4]</a>. The main benefit to Pulumi is its ability to use well known and complex languages for more specificity. <a href="https://www.pulumi.com/product/infrastructure-as-code">[5]</a>. In some cases it is reliant on API’s as most other IAC’s are. This will be similar to our project as it will use ansible and N8N to run infrastructure queries and deployments quickly and simply.</li>
 </ul></td></tr>
 <tr><td><b>Ansible</b></td>
 <td><ul>
-<li></li>
+<li>This will be our main tool for deployments and management of systems.</li>
 </ul></td></tr>
 <tr><td><b>Puppet</b></td>
 <td><ul>
-<li></li>
+<li>Puppet is a pretty well known enterprise configuration management platform for automated deployments, security enforcement, and remediation across large scale environments. This tool is meant to decrease the burden of environmental remediation by completing real-time audit reports and automated enforcement <a href="https://www.puppet.com/">[6]</a>. The major similarity between this tool and our capstone project is that both have the goal of remediation. There is also a parallel with Puppets automated deployment and our goal of automated VM deployments.</li>
 </ul></td></tr>
 <tr><td><b>Chef</b></td>
 <td><ul>
-<li></li>
+<li>Chef is an enterprise automation platform that targets management, security compliance and overall infrastructure remediation. It is a consistent infrastructure tool for remaining compliant to CIS standards with little human moderation. A nice part about this program is that it has the inbuilt ability to rotate its keys <a href="https://www.chef.io/products/chef-infra">[7]</a>. This tool is almost an exact parallel to the type of tool we wish to build for the LeahyCenter LLC. It contains system remediation, the ability for large scale deployments, and security compliance tools. <a href="https://www.chef.io/blog/configuration-and-compliance-as-code-with-vmware-and-chef"[8]</a></li>
 </ul></td></tr>
 <tr><td><b>Packer</b></td>
 <td><ul>
-<li></li>
+<li>This open source tool is used for the creation and templating of a golden image. A ISO, Qcow2, [et;all] image which can be used for redeploying at mass scale <a href="https://developer.hashicorp.com/packer/tutorials/cloud-production/golden-image-with-hcp-packer">[9]</a>. These images can often be used in addition to a fog server for large scale deployments. This directly relates to our project due to the fact that the tool aligns perfectly with our expectation to redeploy golden images should the cryptographic hash not be expected.</li>
 </ul></td></tr>
 <tr><td><b>Veewee</b></td>
 <td><ul>
-<li></li>
+<li>This tool is used for the creation of KVM’s and VM images. It is also used for automating the creation process, provisioning and packaging of specific VM images <a href="https://www.graphapp.ai/engineering-glossary/devops/veewee">[10]</a>. This is similar to the project as we want to make deployments of VMs simpler for the administrative user. Both this tool and the project match in scope by allowing for rapid deployment of clean and consistent environments</li>
 </ul></td></tr>
 <tr><td><b>Vagrant</b></td>
 <td><ul>
-<li></li>
+<li>This tool is used for deploying environments through automated means. It was designed to decrease the amount of time between deployments and allow for a more seamless transition. It can be used to automatically install software and alter configurations of servers <a href="https://developer.hashicorp.com/vagrant/intro">[11]</a></li>
 </ul></td></tr>
 <tr><td><b>Red Hat Satellite && Suse Manager</b></td>
 <td><ul>
-<li></li>
+<li>Satellite works as a remote management tool created specifically for system administrators. Its purpose being for automated patch management, system updating, and compliance checks on remote machines <a href="https://medium.com/hybrid-cloud-survival-guide/benefits-of-deploying-red-hat-satellite-and-ansible-for-patch-management-6461220ad5c5">[12]</a>. For Suse manager it is essentially the same as Satellite but its main focus is on Linux based distributions This correlates with our project as it parallels our goals of automated malware artifact cleanup and system restoration.</li>
 </ul></td></tr>
 <tr><td><b>ManageEngine OpManager && Zabbix && Nagios</b>
 <td><ul>
-<li></li>
+<li>All of the tools above are network and infrastructure monitoring tools. ManageEngine is used to analyze network infrastructure with a focus on integrated troubleshooting and configuration management <a href="https://www.manageengine.com/network-monitoring/">[13]</a>. While Manage Engine doesn’t necessarily correlate with the goals of the project, its centralized alerting capabilities might be a good thing to research for the end of our project depending on how much time is left.</li>
+<li>Zabbix is an open source monitoring tool for VMs which collects and displays basal VM metrics. As a tool, Zabbix, allows for performance monitoring and cloud services <a href="https://www.grandmetric.com/zabbix-network-monitoring">[14]</a>. This tool relates to the project through its ability to detect system changes indicating a potential for malware presence on proxmox VMs.</li>
+<li>Nagios is an open source event monitoring engine that is meant to prevent IT downtime. It does this by maintaining moderation of systems while alerting services for servers, switches, applications failure <a href="https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/about.html">[15]</a>. This tool only relates to the project because of its ability to check for system state changes and alert infrastructure. Implementing alert infrastructure into our tool would only heighten the overall production quality of our tool.</li>
 </ul></td></tr>
 
 </table><br><hr>
