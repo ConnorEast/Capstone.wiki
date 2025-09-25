@@ -70,7 +70,14 @@
 </ul></td></tr>
 <tr><td><b>NIST Cybersecurity Framework 2.0 and SP 800-61r3</b></td>
 <td><ul>
-<li>This framework focuses on the base functions necessary for a proper cybersecurity response. Its main functions are "Govern", "Identify", "Protect", "Detect", "respond", and "recover". All steps have their own connection to the project and justification for discussion in our project. Below you can see a description of each phase as well as how it relates to our project: <a href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf">[18]</a></li>
+<li>This framework focuses on the base functions necessary for a proper cybersecurity response. Its main functions are "Govern", "Identify", "Protect", "Detect", "respond", and "recover". All steps have their own connection to the project and justification for discussion in our project. Below you can see a description of each phase as well as how it relates to our project: <a href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf">[18]</a><br>
+<section>~~~ <b>1. Govern</b>: This section is primarily supporting the preparation phase as it establishes the foundation for incident response. By having thorough policies, procedures, and individual responsibility delineations; you will have a better ability to manage potential incidents. This can also be helpful for legal and regulatory compliance. Overall, this section doesn't majorly relate to our project outside of basal incident response. <br>
+~~~ <b>2. Identify</b>: This section spans the preparatory, as well as the detection & analysis phases of source 18. Its main role in said phase is for asset discovery, threat intelligence and vulnerability management. By managing ones Assets; you better know what needs to be protected. By understanding the Threat landscape you can better located known vulnerabilities on your system. Finally, by understanding your risk tolerance and your prioritization you will better know the amount of resources in which you will need for the completion of your project. The major sectors of this that correlate to our project are Asset Inventory collection and Risk Identification.<br>
+~~~ <b>3. Protect</b>: This item is considered to be primarily a member of the Preparation Phase. It is used specifically for the goal of limiting incidents through safeguard implementation. This include's access control and authentication, security awareness training, data protection, and system hardening specifically. In relation to our project system hardening would be the closest. We want to implement VM creation as well as VM hardening, server hardening and general implementation of security software.<br>
+~~~ <b>4. Detect</b>: <br>
+~~~ <b>5. Respond</b>: </br>
+~~~ <b>6. Recover</b>: </section>
+<br><br></li>
 </ul></td></tr>
 <tr><td><b>CIS (Center for Internet Security) Benchmarks</b></td>
 <td><ul>
