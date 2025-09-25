@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><body>
-<h3><b><i>Tools:</i></b></h3>
+<span><h3><b><i>Tools:</i></b></h3>~~~~~~~~~</span>
 <span>This section is for tools which relate to the project we are planning to complete. Certain aspects of all of these various tools will be implemented into our project. Each source is linked however, in the Bibliography section at the bottom of the page each item will be specified in MLA format.</span><br><br>
 <table><tr><th>Tool</th><th>Description</th></tr>
 <tr><td><b>Terraform</b>:</td>
