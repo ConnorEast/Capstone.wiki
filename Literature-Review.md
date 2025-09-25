@@ -58,13 +58,15 @@
 ~~~ <b>3. Assess and decide</b>: Confirm the incident is indeed an incident and formulate a response. <br>
 ~~~ <b>4. Respond</b>: Contain, Eradicate, recover from and analyze the incident. <br>
 ~~~ <b>5. Learn</b>: This section is essentially to modify your management policy in order to decrease the likelihood of these causing issues in the future</section>
-<br>
+<br><br>
 <span>There is more to this specific benchmark however, this will be more thoroughly explained through how it relates to the project. This relates to the project as it provides a structured approach for detecting, reporting, assessing, and responding to incidents which is the second part of our project. By implementing basic risk-management and incident response into our project we hope to improve and make the tool more reliable for large scale enterprises. The major consideration to keep in mind is that, given our project will be mostly autonomous, concepts present in this framework will need to be present in our scripts. </span>
 </li>
 </ul></td></tr>
 <tr><td><b>MITRE ATT&CK Framework</b></td>
 <td><ul>
-<li></li>
+<li>This framework goes over the tactics and techniques modern day threat actors have used and as such is a great reference for automating threat hunting and remediation. The major part to this framework which will benefit our project would be the TTPS [Tactics, Techniques and Procedures] listed by this framework. It shows sub techniques and procedure run by actual malware strains. <a href="https://attack.mitre.org/">[17]</a>
+<br><br> The reason this will be useful for our project as its goes over and will help explain how malware samples compromise our systems. Everything from how they are executed, how they Persist on the system, how they evade Defense monitoring; and more can be used in further explaining high level concepts.
+</li>
 </ul></td></tr>
 <tr><td><b>NIST Cybersecurity Framework 2.0 and SP 800-61r3</b></td>
 <td><ul>
