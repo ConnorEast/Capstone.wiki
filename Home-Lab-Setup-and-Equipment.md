@@ -19,7 +19,7 @@
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
-</ol></td></tr></table><br>
+</ol></td></tr></table>
 <hr>
 <img width="999" height="751" alt="image" src="https://github.com/user-attachments/assets/bf29d420-5c6d-485f-b4e9-0998f208d88e" />
 <br>
