@@ -121,7 +121,7 @@ The environment will simulate a small enterprise network, enabling repeatable te
   <li>Tamnoon. (2024). <em>Automated Cloud Remediation Guide</em>. https://tamnoon.io/blog/automated-cloud-remediation-guide/</li>
 </ul>
 <br><hr>
-<h2><b><i>Project 2:</i></b> Project 2: IOT and VR</h2>
+<h2><b><i>Project 2:</i></b> IOT and VR</h2>
 <h3><i>Problem Statement:</i></h3>
 <span>With the creation and population of IOT Devices throughout modern life; security is paramount. From online camera systems, to VR equipment there is a need for major security measures over-halling. These devices continuously transmit sensitive data over tunnels with weak authentication, unencrypted traffic, and a lack of network monitoring. As such a method of detecting abnormal behavior across IoT and VR devices is necessary</span>
 <h3><i>Proposed Solution:</i></h3>
