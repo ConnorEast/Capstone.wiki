@@ -58,11 +58,11 @@
 <td><ul>
 <li></li>
 </ul></td></tr>
-<tr><td><b></b></td>
+<tr><td><b>NIST Cybersecurity Framework 2.0 and SP 800-61r3</b></td>
 <td><ul>
 <li></li>
 </ul></td></tr>
-<tr><td><b></b></td>
+<tr><td><b>CIS (Center for Internet Security) Benchmarks</b></td>
 <td><ul>
 <li></li>
 </ul></td></tr>
