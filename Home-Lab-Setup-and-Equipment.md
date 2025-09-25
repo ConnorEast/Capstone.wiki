@@ -21,6 +21,9 @@
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
 </ol></td></tr></table><br>
 <hr>
+<img width="999" height="751" alt="image" src="https://github.com/user-attachments/assets/bf29d420-5c6d-485f-b4e9-0998f208d88e" />
+<br>
+<hr>
 <h3><b><i>TP-Link Router Setup</i></b></h3>
 <span>After having issues with the original Adtran 854-v6 router which was used prior to lab setup, it was decided to swap over to a TP-link router. See the "Current Equipment" section for the specs. In order to setup this router I unplugged the previous router from the modem and went through the basic setup. The major points to note on the setup section are; manual setup of dhcp occured, MAC address copying was applied at the hardware level, DNS was setup manually, et;all. Outside of that the new mac address needed to get added to the ISP routing database for proper network connectivity.</span>
 <br><hr>
