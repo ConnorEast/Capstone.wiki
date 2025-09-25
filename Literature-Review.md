@@ -52,14 +52,14 @@
 <tr><th><b>BenchMark Name</b></th><th>Description</th></tr>
 <tr><td><b>ISO/IEC 27035 Incident Management</b></td>
 <td><ul>
-<li>Remediation processes often are not fully comprehended and as such, undetermined measures, failures in service, and other issues will often arise. In most cases vulnerability can be caused by a variety of weaknesses in OS's or applications. The 5-phase process suggested for Incident manage consists of <br>
---- 1. Plan & Prepare: Create a management policy<br>
---- 2. Identify & Report: Locate and report events to a centralized system<br>
---- 3. Assess and deccide: Confirm the incident is indeed an incident and formulate a response.<br>
---- 4. Respond: Contain, Eradicate, Recover from and analyze the incident.<br>
---- 5. Learn: This section is essentially to modify your management policy in order to decrease the likelihood of this causing issues in the future
+<li><span>Remediation processes often are not fully comprehended and as such, undetermined measures, failures in service, and other issues will often arise. In most cases vulnerability can be caused by a variety of weaknesses in OS's or applications. The 5-phase process suggested for Incident manage consists of the following:</span> <br>
+<section>~~~ <b>1. Plan & Prepare</b>: Create a management policy<br>
+~~~ <b>2. Identify & Report</b>: Locate and report events to a centralized system<br>
+~~~ <b>3. Assess and decide</b>: Confirm the incident is indeed an incident and formulate a response. <br>
+~~~ <b>4. Respond</b>: Contain, Eradicate, recover from and analyze the incident. <br>
+~~~ <b>5. Learn</b>: This section is essentially to modify your management policy in order to decrease the likelihood of these causing issues in the future</section>
 <br>
-
+<span></span>
 </li>
 </ul></td></tr>
 <tr><td><b>MITRE ATT&CK Framework</b></td>
