@@ -70,7 +70,7 @@
 </ul></td></tr>
 <tr><td><b>NIST Cybersecurity Framework 2.0 and SP 800-61r3</b></td>
 <td><ul>
-<li>This framework focuses on the base functions necessary for a proper cybersecurity response. Its main functions are "Govern", "Identify", "Protect", "Detect", "respond", and "recover".<a href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf">[18]</a></li>
+<li>This framework focuses on the base functions necessary for a proper cybersecurity response. Its main functions are "Govern", "Identify", "Protect", "Detect", "respond", and "recover". All steps have their own connection to the project and justification for discussion in our project. Below you can see a description of each phase as well as how it relates to our project: <a href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf">[18]</a></li>
 </ul></td></tr>
 <tr><td><b>CIS (Center for Internet Security) Benchmarks</b></td>
 <td><ul>
