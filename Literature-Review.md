@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><body>
-<h3><b><i>Tools:</i></b></h3>
+<h3><b><i>Tool Review:</i></b></h3>
 <span>This section is for tools which relate to the project we are planning to complete. Certain aspects of all of these various tools will be implemented into our project. Each source is linked however, in the Bibliography section at the bottom of the page each item will be specified in MLA format.</span><br><br>
 <table><tr><th>Tool</th><th>Description</th></tr>
 <tr><td><b>Terraform</b>:</td>
@@ -47,7 +47,7 @@
 </ul></td></tr>
 
 </table><br><hr>
-<h3><b><i>Benchmarks:</i></b></h3>
+<h3><b><i>Benchmark Review:</i></b></h3>
 <table>
 <tr><th><b>BenchMark Name</b></th><th>Description</th></tr>
 <tr><td><b>ISO/IEC 27035 Incident Management</b></td>
@@ -75,7 +75,7 @@
 ~~~ <b>2. Identify</b>: This section spans the preparatory, as well as the detection & analysis phases of source 18. Its main role in said phase is for asset discovery, threat intelligence and vulnerability management. By managing ones Assets; you better know what needs to be protected. By understanding the Threat landscape you can better located known vulnerabilities on your system. Finally, by understanding your risk tolerance and your prioritization you will better know the amount of resources in which you will need for the completion of your project. The major sectors of this that correlate to our project are Asset Inventory collection and Risk Identification.<br>
 ~~~ <b>3. Protect</b>: This item is considered to be primarily a member of the Preparation Phase. It is used specifically for the goal of limiting incidents through safeguard implementation. This include's access control and authentication, security awareness training, data protection, and system hardening specifically. In relation to our project system hardening would be the closest. We want to implement VM creation as well as VM hardening, server hardening and general implementation of security software.<br>
 ~~~ <b>4. Detect</b>: <br>
-~~~ <b>5. Respond</b>: </br>
+~~~ <b>5. Respond</b>: <br>
 ~~~ <b>6. Recover</b>: </section>
 <br><br></li>
 </ul></td></tr>
@@ -93,7 +93,7 @@
 </ul></td></tr>
 </table>
 <br><hr>
-<h3><b><i>Academic Literature</i></b></h3>
+<h3><b><i>Academic Literature Review</i></b></h3>
 <table>
 <tr><th><b></b></th><th></th></tr>
 <tr><td><b></b></td>
