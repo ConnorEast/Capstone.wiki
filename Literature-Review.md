@@ -52,14 +52,14 @@
 <tr><th><b>BenchMark Name</b></th><th>Description</th></tr>
 <tr><td><b>ISO/IEC 27035 Incident Management</b></td>
 <td><ul>
-<li><span>Remediation processes often are not fully comprehended and as such, undetermined measures, failures in service, and other issues will often arise. In most cases vulnerability can be caused by a variety of weaknesses in OS's or applications. The 5-phase process suggested for Incident manage consists of the following:</span> <br>
+<li><span>Remediation processes often are not fully comprehended and as such, undetermined measures, failures in service, and other issues will often arise. In most cases vulnerability can be caused by a variety of weaknesses in OS's or applications. The 5-phase process suggested for Incident manage consists of the following: <a href="https://www.iso27001security.com/html/27035.html">[16]</a></span> <br>
 <section>~~~ <b>1. Plan & Prepare</b>: Create a management policy<br>
 ~~~ <b>2. Identify & Report</b>: Locate and report events to a centralized system<br>
 ~~~ <b>3. Assess and decide</b>: Confirm the incident is indeed an incident and formulate a response. <br>
 ~~~ <b>4. Respond</b>: Contain, Eradicate, recover from and analyze the incident. <br>
 ~~~ <b>5. Learn</b>: This section is essentially to modify your management policy in order to decrease the likelihood of these causing issues in the future</section>
 <br>
-<span></span>
+<span>There is more to this specific benchmark however, this will be more thoroughly explained through how it relates to the project. This relates to the project as it provides a structured approach for detecting, reporting, assessing, and responding to incidents which is the second part of our project. By implementing basic risk-management and incident response into our project we hope to improve and make the tool more reliable for large scale enterprises. The major consideration to keep in mind is that, given our project will be mostly autonomous, concepts present in this framework will need to be present in our scripts. </span>
 </li>
 </ul></td></tr>
 <tr><td><b>MITRE ATT&CK Framework</b></td>
