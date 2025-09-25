@@ -13,7 +13,7 @@
 </ul></td></tr>
 <tr><td><b>Ansible</b></td>
 <td><ul>
-<li>This will be our main tool for deployments and management of systems.</li>
+<li>Ansible connects to systems over SSH and runs commands without installing any software on them. You write "playbooks" in simple YAML that describe what you want done, and Ansible figures out how to do it. It can manage thousands of systems simultaneously and ensure they're all configured identically.</li>
 </ul></td></tr>
 <tr><td><b>Puppet</b></td>
 <td><ul>
