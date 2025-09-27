@@ -82,9 +82,9 @@
 <tr><td><b>CIS (Center for Internet Security) Benchmarks</b></td>
 <td><ul>
 <li>This benchmark is by far the most comprehensive and correlative benchmark for our project. It serves as both a foundation for the creation of a secure infrastructure, as well as a compliance benchmark. The major part of this benchmark would be the CIS Debian 12 Benchmark which goes over Debian, the base OS type for Proxmox, and how to harden it. Things like Host OS Security, Network Security, Access Controls, and Logging and Monitoring are all specified by this documentation <a href="https://www.cisecurity.org/cis-benchmarks">[19]</a>. For golden image deployments we can also look at their benchmarks as they have some for windows, ubuntu, debian, and more. Some of the major items that should be integrated into our system are as follows:
-<br>~~~ <b>1. Proxmox VE Hardening</b>: Improve host OS security, network security, access management, and monitoring implementation.<br>
-<br>~~~ <b>2. VM hardening</b>: Use the benchmarks to harden our VM template golden images<br>
-<br>~~~ <b>3. Compliance Integration</b>: Using ansible we should implement compliance checks both during and following deployment.<br>
+<br>~~~ <b>1. Proxmox VE Hardening</b>: Improve host OS security, network security, access management, and monitoring implementation.
+<br>~~~ <b>2. VM hardening</b>: Use the benchmarks to harden our VM template golden images
+<br>~~~ <b>3. Compliance Integration</b>: Using ansible we should implement compliance checks both during and following deployment.
 <br>~~~ <b>4. Improve Hardware Security</b>: Apply CIS networking device benchmark to the TP-Link and Cisco Switch.<br><br>
 The major benefit which will come from the implementation of this specific benchmark would be two fold. Firstly it will prepare us for the compliance requirements most companies require (Soc, PCI-DSS, etc). Secondly it will teach us how to build our own infrastructure-as-code program through ansibilization. </li>
 </ul></td></tr>
