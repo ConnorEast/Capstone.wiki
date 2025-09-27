@@ -106,7 +106,7 @@ The major benefit which will come from the implementation of this specific bench
 <ul>
 <li>Idempotency: an IaC principle whos sole purpose is to reconfigure an environment to basal metrics as to achieve consistent configuration for environmental recreation, script deployments, et;all.  </li>
 <li>Deployment needs: For the intended scenario the scripts used must be able to install or uninstall programs from multiple OS distributions; in addition to enabling system operations, displaying information, restarting and shutting down stations, user creation and more.</li>
-<li></li>
+<li>Playbook Scripting: Playbooks can have a lot of inbuilt host information or it can use roles.</li>
 <li></li>
 <li></li>
 </ul>
