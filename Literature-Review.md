@@ -99,34 +99,12 @@ The major benefit which will come from the implementation of this specific bench
 </table>
 <br><hr>
 <h3><b><i>Academic Literature Review</i></b></h3>
-<table>
-<tr><th><b></b></th><th></th></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-<tr><td><b></b></td>
-<td><ul>
-<li></li>
-</ul></td></tr>
-</table>
-</table>
-<br><hr>
+<h4><a href="https://ieeexplore.ieee.org/document/8468270">Unleashing Full Potential of Ansible Framework: University Labs Administration</a></h4>
+
+<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36"></a></h4>
+
+<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36"></a></h4>
+
+<br><br><hr>
 <h3><b><i>Sources</i></b></h3>
 </body></html>
