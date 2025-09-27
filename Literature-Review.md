@@ -81,7 +81,11 @@
 </ul></td></tr>
 <tr><td><b>CIS (Center for Internet Security) Benchmarks</b></td>
 <td><ul>
-<li></li>
+<li>This benchmark is by far the most comprehensive and correlative benchmark for our project. It serves as both a foundation for the creation of a secure infrastructure, as well as a compliance benchmark. The major part of this benchmark would be the CIS Debian 12 Benchmark which goes over Debian, the base OS type for Proxmox, and how to harden it. Things like Host OS Security, Network Security, Access Controls, and Logging and Monitoring are all specified by this documentation <a href="https://www.cisecurity.org/cis-benchmarks">[19]</a>. For golden image deployments we can also look at their benchmarks as they have some for windows, ubuntu, debian, and more. Some of the major items that can be automated with our ansible deployment are as follows:
+<br>~~~ <b>4. </b>: <br>
+<br>~~~ <b>4. </b>: <br>
+<br>~~~ <b>4. </b>: <br>
+<br>~~~ <b>4. </b>: <br></li>
 </ul></td></tr>
 <tr><td><b></b></td>
 <td><ul>
