@@ -101,10 +101,13 @@ The major benefit which will come from the implementation of this specific bench
 <h3><b><i>Academic Literature Review</i></b></h3>
 <h4><a href="https://ieeexplore.ieee.org/document/8468270">Unleashing Full Potential of Ansible Framework: University Labs Administration</a></h4>
 
-<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36"></a></h4>
+<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36">The practice of developing the academic cloud using the Proxmox VE platform</a></h4>
 
-<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36"></a></h4>
+<br><br><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
+<span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span>
 
+<br><br><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">ArticlePDF Available
+Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <br><br><hr>
 <h3><b><i>Sources</i></b></h3>
 </body></html>
