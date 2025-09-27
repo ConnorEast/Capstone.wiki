@@ -109,8 +109,8 @@ The major benefit which will come from the implementation of this specific bench
 <li>Playbook Scripting: Playbooks can have a lot of inbuilt host information or it can use roles. Different devices will require different syntax so configuring with that in mind is a must</li>
 </ul>
 </span>
-<br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36">The practice of developing the academic cloud using the Proxmox VE platform</a></h4>
-
+<br><br><hr><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36">The practice of developing the academic cloud using the Proxmox VE platform</a></h4>
+<span><b><i>Overview</i></b>: This paper discusses the practical implementation of cloud based computing into a Proxmox based educational infrastructure. This paper was designed for locations with limited qualified IT staff, as well as education institutions which may not have the resources for self hosted virtual environments. Given this paper is originally surrounding Ukraine, it is pertinent to mention that the means in which universities, schools, or government agencies act may not relate fully to western conceptualizations. Given cloud services ability for virtualization of computing resources, high productivity, reduced cost, and scalability it is a logical next step to implement virtualization. Given Proxmox is free and open source, colleges and universities with minimal budgets can see improved performance, opperational integrity, scalabitiy, and perform reliable and cost effective risk assessment tests.</span>
 <br><br><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
 <span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span>
 
