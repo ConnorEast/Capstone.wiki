@@ -111,10 +111,12 @@ The major benefit which will come from the implementation of this specific bench
 </span>
 <br><br><hr><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36">The practice of developing the academic cloud using the Proxmox VE platform</a></h4>
 <span><b><i>Overview</i></b>: This paper discusses the practical implementation of cloud based computing into a Proxmox based educational infrastructure. This paper was designed for locations with limited qualified IT staff, as well as education institutions which may not have the resources for self hosted virtual environments. Given this paper is originally surrounding Ukraine, it is pertinent to mention that the means in which universities, schools, or government agencies act may not relate fully to western conceptualizations. Given cloud services ability for virtualization of computing resources, high productivity, reduced cost, and scalability it is a logical next step to implement virtualization. Given Proxmox is free and open source, colleges and universities with minimal budgets can see improved performance, opperational integrity, scalabitiy, and perform reliable and cost effective risk assessment tests. While I doubt we will add cloud computing into our project, parts of this can most definitely be incorporated into our prohect</span>
-<br><br><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
+<img width="902" height="413" alt="image" src="https://github.com/user-attachments/assets/9a34f122-aa6e-41c2-b143-ee5cacc932fc" />
+
+<br><br><hr><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
 <span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span>
 
-<br><br><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">ArticlePDF Available
+<br><br><hr><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">ArticlePDF Available
 Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <br><br><hr>
 <h3><b><i>Sources</i></b></h3>
