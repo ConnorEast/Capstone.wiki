@@ -100,15 +100,13 @@ The major benefit which will come from the implementation of this specific bench
 <br><hr>
 <h3><b><i>Academic Literature Review</i></b></h3>
 <h4><a href="https://www.researchgate.net/publication/325248581_Unleashing_Full_Potential_of_Ansible_Framework_University_Labs_Administration">Unleashing Full Potential of Ansible Framework: University Labs Administration</a></h4>
-<span><b><i>Overview</i></b>: Ansible, A language programmed using python, is a large contributor in IaC [Infrastructure as code] environments. The document spans how the DevOp's team, using Ansibles language YAML, was able to bridge the knowledge gap between IT operations professionals and software developers. For practical application, the Ansible based platform was tested at Brno University of Technology following its completion. They then go into comparisons between other IaC platforms such as Chef, Puppet, SaltStackm CloudFormation and Terraform in comparison to Ansible.</span>
+<span><b><i>Overview</i></b>: Ansible, A language programmed using python, is a large contributor in IaC [Infrastructure as code] environments. The document spans how the DevOp's team, using Ansibles language YAML, was able to bridge the knowledge gap between IT operations professionals and software developers. For practical application, the Ansible based platform was tested at Brno University of Technology following its completion. They then go into comparisons between other IaC platforms such as Chef, Puppet, SaltStackm CloudFormation and Terraform in comparison to Ansible. Specific packages will be required depending on the goal of the ansible script. for installing or removing items on a windows VM or computer, chocolatey must be installed. </span>
 <img width="479" height="237" alt="image" src="https://github.com/user-attachments/assets/c494f0a7-44ba-424c-90ba-29dcc8a005c4" /><br>
 <span><b><i>Major Points</i></b>: 
 <ul>
 <li>Idempotency: an IaC principle whos sole purpose is to reconfigure an environment to basal metrics as to achieve consistent configuration for environmental recreation, script deployments, et;all.  </li>
 <li>Deployment needs: For the intended scenario the scripts used must be able to install or uninstall programs from multiple OS distributions; in addition to enabling system operations, displaying information, restarting and shutting down stations, user creation and more.</li>
-<li>Playbook Scripting: Playbooks can have a lot of inbuilt host information or it can use roles.</li>
-<li></li>
-<li></li>
+<li>Playbook Scripting: Playbooks can have a lot of inbuilt host information or it can use roles. Different devices will require different syntax so configuring with that in mind is a must</li>
 </ul>
 </span>
 <br><br><h4><a href="https://acnsci.org/journal/index.php/etq/article/view/36">The practice of developing the academic cloud using the Proxmox VE platform</a></h4>
