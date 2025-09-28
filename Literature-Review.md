@@ -121,23 +121,23 @@ The major benefit which will come from the implementation of this specific bench
 <li><b><i>Memory-Resident Malware</i></b>: This type of malware remains in memory until it is called by a legitimate process or authenticate process. Some examples would be Code Red, SQL Slammer, and Poweliks. Poweliks upon being ran added 2 registry keys for persistence.</li>
 <li><b><i>Windows Registry Malware</i></b>: This form of malware installs a registry key with obfuscated and encrypted JavaScript for execution using PowerShell or WMI. If powershell is used then the encoded shellcode is injected into a process using a technique called Process Hollowing. A example of this would be PowerWare.</li>
 <li><b><i>Rootkits fileless malware</i></b>: This type of malware requires admin level credentials and is not considered fully fileless. An example of this would be Phase bot which stole victim information and FTP data. It hid itself in registry.</li>
-</ul><br><br>
+</ul><br>
 <span><b><i>System Behavior Detection:</i></b></span>
 <ol>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-
+<li>Monitor Remote command execution in PowerShell</li>
+<li>If the user had admin privileges for WMI and .NET framework base class libraries</li>
+<li>If a program is running in main memory there is the possibility for maliciousness</li>
+<li>Event ID 4688: monitoring of processes created by PowerShell is paramount</li>
+<li>Event ID 7040: Monitor that it is set to disabled and has not been changed</li>
+<li>Event ID 10148: This mould be to monitor WS-Management related requests to specific IP's and Ports.</li>
 </ol>
 <span><b><i>rule based detection:</i></b></span>
 <ol>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>If cmd.exe has the parent of winword.exe, excel.exe, powerpnt.exe or outlook.exe and a child process of powershell.exe its likely malware</li>
+<li>if cmd.exe has the parent of winword.exe, excel.exe, powerpnt.exe or outlook.exe that is cause for suspicion</li>
+<li>If powershell.exe has the parent process of winword.exe that is cause for suspicion</li>
+<img width="705" height="431" alt="image" src="https://github.com/user-attachments/assets/03ac52ce-a9e7-4faf-a58e-b54a38c19c3f" />
+
 
 </ol><br>
 <ul>
