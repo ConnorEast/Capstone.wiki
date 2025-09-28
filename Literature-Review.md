@@ -114,9 +114,9 @@ The major benefit which will come from the implementation of this specific bench
 <img width="902" height="413" alt="image" src="https://github.com/user-attachments/assets/9a34f122-aa6e-41c2-b143-ee5cacc932fc" />
 
 <br><br><hr><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
-<span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span>
+<span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span><br>
 <span><b><i>Overview</i></b>: This document is made for the explicit purpose of talking about multifarious [multivariable and varied] fileless malware strains that run off legitimate processes . While, we will not be explicitly using Fileless malware some items of this may be useful for further reference. Fileless malware takes control of vulnerabilities in locally installed legitimate software's in an effort to exploit and load a script in memory without requiring any interaction with the local file systems. Tools inbuilt in windows such as WMI and PowerShell have been found too be two of said programs which contain vulnerabilities for Fileless malware. Interestingly it seems that Microsoft's .NET framework revolutionized the malware industry as it allowed malware creators to essentially interact with the operating system and exploit inbuilt vulnerabilities in products using said framework. Fileless malware can be used for Reconnaissance, execution, persistence, or data theft. The lifecycle begins with the attack vector [first infection], followed by the execution of the malware, and finally escalation into a trusted source. </span><br>
-<span></span><br>
+<span>Start at Memory-resident malware when reading on 9/28.</span><br>
 <img width="786" height="376" alt="image" src="https://github.com/user-attachments/assets/c9227396-4e1e-4b94-8886-18c891cccff4" /><br><br>
 
 <span><b><i>Interesting quotes:</i></b></span>
