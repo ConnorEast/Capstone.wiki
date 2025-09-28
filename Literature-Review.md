@@ -116,10 +116,30 @@ The major benefit which will come from the implementation of this specific bench
 <br><br><hr><h4><a href="https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x">An emerging threat Fileless malware: a survey and research challenges</a></h4>
 <span><b><i>Warning: May be too specific for this project but still a good read.</i></b></span><br>
 <span><b><i>Overview</i></b>: This document is made for the explicit purpose of talking about multifarious [multivariable and varied] fileless malware strains that run off legitimate processes . While, we will not be explicitly using Fileless malware some items of this may be useful for further reference. Fileless malware takes control of vulnerabilities in locally installed legitimate software's in an effort to exploit and load a script in memory without requiring any interaction with the local file systems. Tools inbuilt in windows such as WMI and PowerShell have been found too be two of said programs which contain vulnerabilities for Fileless malware. Interestingly it seems that Microsoft's .NET framework revolutionized the malware industry as it allowed malware creators to essentially interact with the operating system and exploit inbuilt vulnerabilities in products using said framework. Fileless malware can be used for Reconnaissance, execution, persistence, or data theft. The lifecycle begins with the attack vector [first infection], followed by the execution of the malware, and finally escalation into a trusted source. </span><br>
-<span>Start at Memory-resident malware when reading on 9/28.</span><br>
 <img width="786" height="376" alt="image" src="https://github.com/user-attachments/assets/c9227396-4e1e-4b94-8886-18c891cccff4" /><br><br>
+<span><b><i>Malware Types:</i></b></span><ul>
+<li><b><i>Memory-Resident Malware</i></b>: This type of malware remains in memory until it is called by a legitimate process or authenticate process. Some examples would be Code Red, SQL Slammer, and Poweliks. Poweliks upon being ran added 2 registry keys for persistence.</li>
+<li><b><i>Windows Registry Malware</i></b>: This form of malware installs a registry key with obfuscated and encrypted JavaScript for execution using PowerShell or WMI. If powershell is used then the encoded shellcode is injected into a process using a technique called Process Hollowing. A example of this would be PowerWare.</li>
+<li><b><i>Rootkits fileless malware</i></b>: This type of malware requires admin level credentials and is not considered fully fileless. An example of this would be Phase bot which stole victim information and FTP data. It hid itself in registry.</li>
+</ul><br><br>
+<span><b><i>System Behavior Detection:</i></b></span>
+<ol>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
 
-<span><b><i>Interesting quotes:</i></b></span>
+</ol>
+<span><b><i>rule based detection:</i></b></span>
+<ol>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+
+</ol><br>
 <ul>
 <li>Since then, WMI has been gaining popularity amongst the attackers, because it can perform system reconnaissance, AV/VM (Virtual Machine) detection, code execution, lateral movement, persistence, and data theft. Similarly, in the case of PowerShell, it is a highly flexible system shell and scripting platform for the attacker to provide all the features in the different stages of an intrusion. Since, it can also be used to bypass anti-virus detection, maintain persistence or infiltrate data.</li>
 <li>Using these capabilities of WMI, an attacker can build a pure backdoor without even dropping the single file to the file system.</li>
