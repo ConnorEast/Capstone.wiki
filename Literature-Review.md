@@ -136,14 +136,15 @@ The major benefit which will come from the implementation of this specific bench
 <li>If cmd.exe has the parent of winword.exe, excel.exe, powerpnt.exe or outlook.exe and a child process of powershell.exe its likely malware</li>
 <li>if cmd.exe has the parent of winword.exe, excel.exe, powerpnt.exe or outlook.exe that is cause for suspicion</li>
 <li>If powershell.exe has the parent process of winword.exe that is cause for suspicion</li>
-<img width="705" height="431" alt="image" src="https://github.com/user-attachments/assets/03ac52ce-a9e7-4faf-a58e-b54a38c19c3f" />
-
-
+</ol>
+<img width="705" height="431" alt="image" src="https://github.com/user-attachments/assets/03ac52ce-a9e7-4faf-a58e-b54a38c19c3f" /><br>
+<span><b><i>Detection and collection:</i></b></span>
+<ol>
+<li>Malicious files are interpreted files such as JavaScript, Visual Basics, and PowerShell. </li>
+<li>Detection methods must decrease the amount of false positives.</li>
 </ol><br>
-<ul>
-<li>Since then, WMI has been gaining popularity amongst the attackers, because it can perform system reconnaissance, AV/VM (Virtual Machine) detection, code execution, lateral movement, persistence, and data theft. Similarly, in the case of PowerShell, it is a highly flexible system shell and scripting platform for the attacker to provide all the features in the different stages of an intrusion. Since, it can also be used to bypass anti-virus detection, maintain persistence or infiltrate data.</li>
-<li>Using these capabilities of WMI, an attacker can build a pure backdoor without even dropping the single file to the file system.</li>
-</ul>
+<span><b><i>Correlation to Project</i></b>: This document is made for the full explanation of showing attack vectors of fileless malware. Almost all instances specified in this relate to Registry edits using PowerShell or WMI for escalation. Many in built system tools can give unnecessary access so scripting reconnaissance for the specific registry and events present in this academic resource would improve the scope of our project. With this information we will be able to make our tool significantly better.</span>
+
 <br><br><hr><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">ArticlePDF Available
 Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <br><br><hr>
