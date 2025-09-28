@@ -147,8 +147,10 @@ The major benefit which will come from the implementation of this specific bench
 <br><br><hr><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">
 Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <span><b><i>Overview</i></b>: This document goes over what IAC technologies are, their purpose, and finally has the goal of getting you to implement IAC technology. Given our project is by extension a IAC for proxmox, this was a logical option for this literature review. This study found the following usage percentaged; CloudFormation 51%, Terraform 30%, Ansible 20%, Chef: 14%, Puppet:16%, and SaltStack at 10%. The purpose of IAC tools is for scripting processes which can be carried out in a infastructure. Some of the main concepts for analyzing IaC tools are idempotency, approach, statelessness, architecture, infastructure state, programming language compatability, data format, management purpose, scalability, security, and cloud intergration. Our project will specifically be analized for idempotency, approach, architecture, infastructure state, management purpose, scalability, and security respectively.</span>
-
-
+<img width="937" height="536" alt="image" src="https://github.com/user-attachments/assets/c322dd5f-e332-4461-9570-83f13675cb43" />
+<br><br><hr>
+<br><br><hr><h4><a href="[=](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/ukuyrpusvz?limiters=&q=practical%20malware%20analysis)">Practical Malware Analysis by Michael Sikorski & Andrew Honig</a></h4>
+<span><b><i>Overview</i></b>: </span>
 
 <br><br><hr>
 <h3><b><i>Sources</i></b></h3>
