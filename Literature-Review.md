@@ -144,9 +144,12 @@ The major benefit which will come from the implementation of this specific bench
 <li>Detection methods must decrease the amount of false positives.</li>
 </ol><br>
 <span><b><i>Correlation to Project</i></b>: This document is made for the full explanation of showing attack vectors of fileless malware. Almost all instances specified in this relate to Registry edits using PowerShell or WMI for escalation. Many in built system tools can give unnecessary access so scripting reconnaissance for the specific registry and events present in this academic resource would improve the scope of our project. With this information we will be able to make our tool significantly better.</span>
-
-<br><br><hr><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">ArticlePDF Available
+<br><br><hr><h4><a href="https://www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies">
 Systematic Analysis of Infrastructure as Code Technologies</a></h4>
+<span><b><i>Overview</i></b>: This document goes over what IAC technologies are, their purpose, and finally has the goal of getting you to implement IAC technology. Given our project is by extension a IAC for proxmox, this was a logical option for this literature review. This study found the following usage percentaged; CloudFormation 51%, Terraform 30%, Ansible 20%, Chef: 14%, Puppet:16%, and SaltStack at 10%. The purpose of IAC tools is for scripting processes which can be carried out in a infastructure. Some of the main concepts for analyzing IaC tools are idempotency, approach, statelessness, architecture, infastructure state, programming language compatability, data format, management purpose, scalability, security, and cloud intergration. Our project will specifically be analized for idempotency, approach, architecture, infastructure state, management purpose, scalability, and security respectively.</span>
+
+
+
 <br><br><hr>
 <h3><b><i>Sources</i></b></h3>
 </body></html>
