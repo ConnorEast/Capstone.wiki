@@ -130,7 +130,7 @@ The major benefit which will come from the implementation of this specific bench
 <li>Event ID 4688: monitoring of processes created by PowerShell is paramount</li>
 <li>Event ID 7040: Monitor that it is set to disabled and has not been changed</li>
 <li>Event ID 10148: This mould be to monitor WS-Management related requests to specific IP's and Ports.</li>
-</ol>
+</ol><br>
 <span><b><i>rule based detection:</i></b></span>
 <ol>
 <li>If cmd.exe has the parent of winword.exe, excel.exe, powerpnt.exe or outlook.exe and a child process of powershell.exe its likely malware</li>
