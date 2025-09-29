@@ -151,6 +151,9 @@ Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <br><br><hr>
 <br><br><hr><h4><a href="[=](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/ukuyrpusvz?limiters=&q=practical%20malware%20analysis)">Practical Malware Analysis by Michael Sikorski & Andrew Honig</a></h4>
 <span><b><i>Overview</i></b>: </span>
+
+<br><br><hr>
+<h3><b><i>Sources</i></b></h3>
 <ul>
 <li>(PDF) Systematic Analysis of Infrastructure as Code Technologies, www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies. Accessed 29 Sept. 2025. </li>
 <li>(PDF) Unleashing Full Potential of Ansible Framework: University Labs Administration, www.researchgate.net/publication/325248581_Unleashing_Full_Potential_of_Ansible_Framework_University_Labs_Administration. Accessed 29 Sept. 2025. </li>
@@ -174,6 +177,4 @@ Oleksiuk, Vasyl P., and Olesia R. Oleksiuk. “The Practice of Developing the Ac
 <li>Windon, Ivan. “Benefits of Deploying Red Hat Satellite and Ansible for Patch Management.” Medium, Hybrid Cloud How-tos, 21 Nov. 2022, medium.com/hybrid-cloud-survival-guide/benefits-of-deploying-red-hat-satellite-and-ansible-for-patch-management-6461220ad5c5. </li>
 <li>www.isect.com, IsecT Ltd. “ISO/IEC 27035:2020-2024 - Information Technology - Information Security Incident Management(4 Parts).” ISO/IEC 27035 Infosec Incident Management, www.iso27001security.com/html/27035.html. Accessed 29 Sept. 2025. </li>
 </ul>
-<br><br><hr>
-<h3><b><i>Sources</i></b></h3>
 </body></html>
