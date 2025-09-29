@@ -151,7 +151,29 @@ Systematic Analysis of Infrastructure as Code Technologies</a></h4>
 <br><br><hr>
 <br><br><hr><h4><a href="[=](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/ukuyrpusvz?limiters=&q=practical%20malware%20analysis)">Practical Malware Analysis by Michael Sikorski & Andrew Honig</a></h4>
 <span><b><i>Overview</i></b>: </span>
-
+<ul>
+<li>(PDF) Systematic Analysis of Infrastructure as Code Technologies, www.researchgate.net/publication/376476103_Systematic_Analysis_of_Infrastructure_as_Code_Technologies. Accessed 29 Sept. 2025. </li>
+<li>(PDF) Unleashing Full Potential of Ansible Framework: University Labs Administration, www.researchgate.net/publication/325248581_Unleashing_Full_Potential_of_Ansible_Framework_University_Labs_Administration. Accessed 29 Sept. 2025. </li>
+<li>“About Nagios Core .” About Nagios Core · Nagios Core Documentation, assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/about.html. Accessed 29 Sept. 2025. </li>
+<li>“Build a Golden Image Pipeline with HCP Packer: Packer: HashiCorp Developer.” Build a Golden Image Pipeline with HCP Packer | Packer | HashiCorp Developer, developer.hashicorp.com/packer/tutorials/cloud-production/golden-image-with-hcp-packer. Accessed 29 Sept. 2025. </li>
+<li>“CIS Benchmarks®.” CIS, Center for Internet Security, www.cisecurity.org/cis-benchmarks. Accessed 29 Sept. 2025. </li>
+<li>“Configuration Management System Software - Chef Infra: Chef.” Chef Software, www.chef.io/products/chef-infra. Accessed 29 Sept. 2025. </li>
+<li>Dinu, Flavius. “Terraform Infrastructure as Code (IAC) Guide with Examples.” Spacelift, Spacelift, 21 July 2025, spacelift.io/blog/terraform-infrastructure-as-code. </li>
+<li>Grzelski, Jakub. “Zabbix - Network Monitoring.” Grandmetric, 17 Aug. 2025, www.grandmetric.com/zabbix-network-monitoring. </li>
+<li>“Infrastructure as Code in Any Language – Pulumi IAC.” Pulumi, www.pulumi.com/product/infrastructure-as-code/. Accessed 29 Sept. 2025. </li>
+<li>“Introduction: Vagrant: HashiCorp Developer.” Introduction | Vagrant | HashiCorp Developer, developer.hashicorp.com/vagrant/intro. Accessed 29 Sept. 2025. </li>
+<li>ManageEngine, communications@manageengine.com. “Monitor Routers, Switches, Firewalls, Servers, and VMS for Fault and Performance.” Network Monitoring Software & Solutions - ManageEngine OpManager, www.manageengine.com/network-monitoring/. Accessed 29 Sept. 2025. </li>
+<li>“Mitre ATT&CK®.” MITRE ATT&CK®, attack.mitre.org/. Accessed 29 Sept. 2025. </li>
+<li>Ninawe, Sumeet. “Terraform vs. Ansible: Differences and Comparison of Tools.” Spacelift, Spacelift, 5 Aug. 2025, spacelift.io/blog/ansible-vs-terraform. </li>
+<li>The NIST Cybersecurity Framework (CSF) 2.0, nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf. Accessed 29 Sept. 2025. </li>
+Oleksiuk, Vasyl P., and Olesia R. Oleksiuk. “The Practice of Developing the Academic Cloud Using the Proxmox VE Platform.” Educational Technology Quarterly, acnsci.org/journal/index.php/etq/article/view/36. Accessed 29 Sept. 2025. </li>
+<li>“Secure, Scalable Automation Built for the Modern Enterprise.” Perforce Puppet: Infrastructure Automation & Operations at Scale, www.puppet.com/. Accessed 29 Sept. 2025. </li>
+<li>Sudhakar, and Sushil Kumar. “An Emerging Threat Fileless Malware: A Survey and Research Challenges - Cybersecurity.” SpringerOpen, Springer Singapore, 14 Jan. 2020, cybersecurity.springeropen.com/articles/10.1186/s42400-019-0043-x. </li>
+<li>Using Pulumi as an IAC Tool for the AWS Cloud - AWS Prescriptive Guidance, docs.aws.amazon.com/prescriptive-guidance/latest/choose-iac-tool/pulumi.html. Accessed 29 Sept. 2025. </li>
+<li>“What Is Infrastructure as Code with Terraform?: Terraform: HashiCorp Developer.” What Is Infrastructure as Code with Terraform? | Terraform | HashiCorp Developer, developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code. Accessed 29 Sept. 2025. </li>
+<li>Windon, Ivan. “Benefits of Deploying Red Hat Satellite and Ansible for Patch Management.” Medium, Hybrid Cloud How-tos, 21 Nov. 2022, medium.com/hybrid-cloud-survival-guide/benefits-of-deploying-red-hat-satellite-and-ansible-for-patch-management-6461220ad5c5. </li>
+<li>www.isect.com, IsecT Ltd. “ISO/IEC 27035:2020-2024 - Information Technology - Information Security Incident Management(4 Parts).” ISO/IEC 27035 Infosec Incident Management, www.iso27001security.com/html/27035.html. Accessed 29 Sept. 2025. </li>
+</ul>
 <br><br><hr>
 <h3><b><i>Sources</i></b></h3>
 </body></html>
