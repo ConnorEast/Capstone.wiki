@@ -158,7 +158,8 @@ iface vmbr1 inet static
 <span><b><i>Step 5</i></b>: Select “Add” in the bottom right-hand corner</span><br><br>
 <span><b><i>Step 6</i></b>: Your new Realm should have been added. Select it and hit the Sync Button</span><br><br>
 </td></tr></table>
-
+<h3><b><i>AD Group Policy</i></b></h3>
+<br><br>
 <h3><b><i>Pi-Hole Installation</i></b></h3>
 <span>The purpose of a pihole device is for use as a DNS sinkhole. Essentially it takes known malicious domains and only allows specific activity to enter the network. To begin I created a Kali linux VM located on the 192.168.100.X/24 Network. Originally this box was going to be rocky linux and was planned to be domain joined; however, due to an impromptu network issue I decided to scrap that in favor of Kali Linux. The first necessary step on this box was to add the newest kali GPG keys to the system as I was running an older ISO version; below are the steps used.</span><br><br>
 <table><tr><td>
