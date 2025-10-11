@@ -201,7 +201,7 @@ iface vmbr1 inet static
 <span>This box will be the main box on which we install our N8N and Ansible instances for management of the PVE nodes available. This box was created under a Ubuntu Server AMD
 </span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>: Install the box;</span><br><br>
+<span><b><i>Step 1</i></b>: Create the VM using a Ubuntu Server ISO;</span><br>
 <span><b><i>Step 2</i></b>: Remove BloatWear:</span><br>
 <i><pre>
 — sudo apt purge cloud-init
@@ -223,13 +223,13 @@ iface vmbr1 inet static
 — sudo npm install -g n8n
 — which n8n [/usr/local/bin/n8n]
 </pre></i><br>
-<span><b><i>Step 5</i></b>: Ansible Host File:</span><br><br>
-<span><b><i>Step 6</i></b>: </span><br><br>
-<span><b><i>Step 7</i></b>: </span><br><br>
-<span><b><i>Step 8</i></b>: .</span><br><br>
-<span><b><i>Step 9</i></b>: </span><br><br>
-<span><b><i>Step 10</i></b>: </span><br><br>
-<span><b><i>Step 11</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: Ansible Host File:</span><br>
+<span><b><i>Step 6</i></b>: </span><br>
+<span><b><i>Step 7</i></b>: </span><br>
+<span><b><i>Step 8</i></b>: .</span><br>
+<span><b><i>Step 9</i></b>: </span><br>
+<span><b><i>Step 10</i></b>: </span><br>
+<span><b><i>Step 11</i></b>: </span><br>
 <span><b><i>Step 12</i></b>: </span>
 </td></tr></table><hr>
 </body></html>
