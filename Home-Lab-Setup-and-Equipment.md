@@ -135,10 +135,10 @@ iface vmbr1 inet static
 --- ““qemu-img convert -f raw -O qcow2 gunzip openwrt-24.10.1-x86-65-generic-ext4-combined-efi.img openwrt-24.10.1”
 --- “qm importdisk 104 openwrt-24.10.1.qcow2 local-lvm –format qcow2”
 </i></pre>
-<span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br></td></tr></table>
+<span><b><i>Step 4</i></b>: Select your VM located at VM-ID 104 and go to the hardware tab. The next step is to attach the newly made drive and select the drive in the boot loader.</span><br><br></td></tr></table><hr>
 
 <h3><b><i>AD Intergration</i></b></h3>
-<span>Active Directory Implementation comes in three sections. First is the setup of the Realm itself. Then the synchronization of the AD environment. Finally the implementation of Group policies in order to control permissions.</span><br><br>
+<span>Active Directory Implementation comes in three sections. First is the setup of the Realm itself. Then the synchronization of the AD environment.</span><br><br>
 <table><tr><td>
 <span><b><i>Step 1</i></b>: On Proxmox go to “Datacenter > Realms”</span><br><br>
 <span><b><i>Step 2</i></b>: Select “Add” located in the top left hand corner</span><br><br>
@@ -159,7 +159,26 @@ iface vmbr1 inet static
 <span><b><i>Step 6</i></b>: Your new Realm should have been added. Select it and hit the Sync Button</span><br><br>
 </td></tr></table>
 <h3><b><i>AD Group Policy</i></b></h3>
-<br><br>
+<span>This section serves for documentation on user permissions and environmental variables relating to AD user integration on my proxmox based server. This will include content such as the streamlining of background images & security integration.</span>
+<table>
+<tr><td>Setting up a background image</td>
+<td><ul>
+<li>Step 1: Create a folder called “background-image” and save your image to it. Take note of the file path.</li>
+<li>Step 2: Open “Group Policy Management > Domains > east.local” and create a new GPU. [I named it “userpolicy”]</li>
+<li>Step 3: right click on the newly made GPO and select edit.</li>
+<li>Step 4: Navigate to the following “User Configuration > Policies > Administrative Templates > Desktop > Desktop” Double click “Desktop Wallpaper”.</li>
+<li>Step 5: On the page labeled “Desktop Wallpaper” set configuration to “enabled”</li>
+<li>Step 6: On the page labeled “Desktop Wallpaper” set Wallpaper name to the filepath of your background image</li>
+</ul></td></tr>
+<tr><td>Group Policy ~~ Preventing Wallpaper Edits</td>
+<td><ul>
+<li>Step 1: Under the “userpolicy” GPO navigate to “User Configuration > Administrative Templates > ControlPanel > Personalization”</li>
+<li>Step 2: Double Select “Prevent changing desktop background” and set it to enabled.</li>
+<li>Step 3: Select Apply and then select OK</li>
+<li>Step 2: Run the following command from the terminal:<span><br> — gpupdate /force</span></li>
+
+</ul></td></tr>
+<br><br></td></tr></table><hr>
 <h3><b><i>Pi-Hole Installation</i></b></h3>
 <span>The purpose of a pihole device is for use as a DNS sinkhole. Essentially it takes known malicious domains and only allows specific activity to enter the network. To begin I created a Kali linux VM located on the 192.168.100.X/24 Network. Originally this box was going to be rocky linux and was planned to be domain joined; however, due to an impromptu network issue I decided to scrap that in favor of Kali Linux. The first necessary step on this box was to add the newest kali GPG keys to the system as I was running an older ISO version; below are the steps used.</span><br><br>
 <table><tr><td>
