@@ -197,5 +197,20 @@ iface vmbr1 inet static
 <span><b><i>Step 5</i></b>: Access the Web Terminal [http://192.168.100.2:80/admin]</span><br><br>
 <span><b><i>Step 6</i></b>: Disable Query Logging at “GUI > settings > system”</span><br><br>
 </td></tr></table>
-
+<h3><b><i>Ansible && N8N Integration</i></b></h3>
+<span> </span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: </span><br><br>
+<span><b><i>Step 2</i></b>:</span><br><br>
+<span><b><i>Step 3</i></b>: </span><br><br>
+<span><b><i>Step 4</i></b>: </span><br><br>
+<span><b><i>Step 5</i></b>: </span><br><br>
+<span><b><i>Step 6</i></b>: </span><br><br>
+<span><b><i>Step 7</i></b>: </span><br><br>
+<span><b><i>Step 8</i></b>: .</span><br><br>
+<span><b><i>Step 9</i></b>: </span><br><br>
+<span><b><i>Step 10</i></b>: </span><br><br>
+<span><b><i>Step 11</i></b>: </span><br><br>
+<span><b><i>Step 12</i></b>: </span>
+</td></tr></table><hr>
 </body></html>
