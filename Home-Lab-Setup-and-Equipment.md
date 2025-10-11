@@ -198,13 +198,32 @@ iface vmbr1 inet static
 <span><b><i>Step 6</i></b>: Disable Query Logging at “GUI > settings > system”</span><br><br>
 </td></tr></table>
 <h3><b><i>Ansible && N8N Integration</i></b></h3>
-<span> </span><br><br>
+<span>This box will be the main box on which we install our N8N and Ansible instances for management of the PVE nodes available. This box was created under a Ubuntu Server AMD
+</span><br><br>
 <table><tr><td>
-<span><b><i>Step 1</i></b>: </span><br><br>
-<span><b><i>Step 2</i></b>:</span><br><br>
-<span><b><i>Step 3</i></b>: </span><br><br>
-<span><b><i>Step 4</i></b>: </span><br><br>
-<span><b><i>Step 5</i></b>: </span><br><br>
+<span><b><i>Step 1</i></b>: Install the box;</span><br><br>
+<span><b><i>Step 2</i></b>: Remove BloatWear:</span><br>
+<i><pre>
+— sudo apt purge cloud-init
+— sudo apt purge landscape-client landscape-common
+— sudo systemctl disable ModemManager.service motd-news.timer,
+</pre></i><br>
+<span><b><i>Step 3</i></b>: Install Ansible</span><br>
+<i><pre>
+— sudo apt install software-properties-common
+— sudo apt-add-repository –yes –update ppa:ansible/ansible
+— sudo apt install ansible
+— ansible –version [returned: Core 2.18.9]
+</pre></i><br>
+<span><b><i>Step 4</i></b>:  Installing N8N [192.168.100.133:5678]</span><br>
+<i><pre>
+— curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+— sudo apt install nodejs
+— sudo apt install npm
+— sudo npm install -g n8n
+— which n8n [/usr/local/bin/n8n]
+</pre></i><br>
+<span><b><i>Step 5</i></b>: Ansible Host File:</span><br><br>
 <span><b><i>Step 6</i></b>: </span><br><br>
 <span><b><i>Step 7</i></b>: </span><br><br>
 <span><b><i>Step 8</i></b>: .</span><br><br>
