@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><body>
+<span></span>
 <table>
 <tr><th>Company</th><th>Response & Collected Info</th></tr>
 <tr><td>[Redacted]</td><td>
@@ -18,9 +19,7 @@
 <li>VMs and LXCs shut down at end of classes to reduce system load, but can be managed independently outside of class time if needed</li>
 <li>Students have their own environment with admin rights to handle all admin tasks, including monitoring, and can choose whichever system they prefer with no restrictions.</li>
 </ul>
-</span>
-</td>
-</tr>
+</span></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
