@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html><body>
 <h3><a href="https://github.com/ConnorEast/Capstone/wiki/Capstone-Project-Proposal">Project exploration:</a></h3>
-<span>With the proliferation of malware incidents in both Enterprise and Educational Environments, detection, response, and recovery are paramount. On top of this, the increasing costs surrounding virtualization have led Enterprise and Educational environments to move too different providers. The goal of this project is to create a IAC [Infrastructure As Code] tool that can be used for VM deployments which can be used as a testing environment for artifact collection from multiple malware strains. </span>
+<span>With the proliferation of malware incidents in both Enterprise and Educational Environments, detection, response, and recovery are paramount. On top of this, the increasing costs surrounding virtualization have led Enterprise and Educational environments to move too different providers. The goal of this project is to create a IAC [Infrastructure As Code] tool that can be used for VM deployments which can be used as a testing environment for artifact collection from multiple malware strains. </span><hr>
 <h3><a href="https://github.com/ConnorEast/Capstone/wiki/Methodology:-Automated-Deployment-&-Malware-Remediation-Tool">Goals:</a></h3>
 <span>The goal of this project is as follows:<br>
 <ul>
@@ -11,7 +11,31 @@
 <li>Collect and Document all artifacts found on the system for integration into a remediation script. </li>
 <li>Rerun environmental creation script and Malware on system before confirming remediation script is functional. </li>
 </ul>
-</span>
+</span><hr>
+<h3><a href="#">Tools & Hardware:</a></h3>
+<h3><b><i>Current Tools</i></b></h3>
+<table><tr><td><ol>
+<li><b></b>: </li>
+<li><b></b>: </li>
+<li><b></b>: </li>
+<li><b></b>: </li>
+<li><b></b>:</li>
+<li><b></b>:</li>
+<li><b></b>:</li>
+<li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
+</ol></td></tr></table>
+
+<h4><b><i>Current Hardware</i></b></h4>
+<table><tr><td><ol>
+<li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
+<li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
+<li><b>Server</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
+<li><b></b>:</li>
+<li><b></b>:</li>
+<li><b></b>:</li>
+<li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
+</ol></td></tr></table>
 
 
 
