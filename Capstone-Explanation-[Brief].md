@@ -16,13 +16,13 @@
 <h3><b><i>Current Tools</i></b></h3>
 <table><tr><td><ol>
 <li><b>N8N</b>: A Open-source workflow automation platform to simplify deployments</li>
-<li><b>Ansible</b>: DNS Filtering</li>
-<li><b></b>: </li>
-<li><b></b>: </li>
+<li><b>Ansible</b>: The main program which will be used for automating the Proxmox Environment. </li>
+<li><b>Pihole</b>: A DNS blocker which will be used in both the malware environment and the management network</li>
+<li><b>Zeek</b>: This will be enabled for network traffic analysis, connection logging</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
-<li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
+<li><b>Tunnel</b>: </li>
 </ol></td></tr></table>
 
 <h4><b><i>Current Hardware</i></b></h4>
