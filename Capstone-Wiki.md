@@ -1,7 +1,17 @@
 <!DOCTYPE html>
 <html><body>
-<h3>Project exploration</h3>
+<h3><a href="https://github.com/ConnorEast/Capstone/wiki/Capstone-Project-Proposal">Project exploration:</a></h3>
 <span>With the proliferation of malware incidents in both Enterprise and Educational Environments, detection, response, and recovery are paramount. On top of this, the increasing costs surrounding virtualization have led Enterprise and Educational environments to move too different providers. The goal of this project is to create a IAC [Infrastructure As Code] tool that can be used for VM deployments which can be used as a testing environment for artifact collection from multiple malware strains. </span>
+<h3><a href="https://github.com/ConnorEast/Capstone/wiki/Methodology:-Automated-Deployment-&-Malware-Remediation-Tool">Goals:</a></h3>
+<span>The goal of this project is as follows:<br>
+<ul>
+<li>Create Golden images of various OS types. [Windows, Linux, Mac]</li>
+<li>Create a tool which is able to redeploy a enterprise level environment on Proxmox. [N8N & Ansible] </li>
+<li>Test Obtained, or Self Designed, Malware on the enterprise level environment created by our tool</li>
+<li>Collect and Document all artifacts found on the system for integration into a remediation script. </li>
+<li>Rerun environmental creation script and Malware on system before confirming remediation script is functional. </li>
+</ul>
+</span>
 
 
 
