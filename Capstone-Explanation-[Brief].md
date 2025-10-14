@@ -15,8 +15,8 @@
 <h3><a href="#">Tools & Hardware:</a></h3>
 <h3><b><i>Current Tools</i></b></h3>
 <table><tr><td><ol>
-<li><b></b>: </li>
-<li><b></b>: </li>
+<li><b>N8N</b>: A Open-source workflow automation platform to simplify deployments</li>
+<li><b>Ansible</b>: DNS Filtering</li>
 <li><b></b>: </li>
 <li><b></b>: </li>
 <li><b></b>:</li>
