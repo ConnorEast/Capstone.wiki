@@ -13,16 +13,13 @@
 </ul>
 </span><hr>
 <h3><a href="#">Tools & Hardware:</a></h3>
-<h3><b><i>Current Tools</i></b></h3>
+<h3><b><i><a href="https://github.com/Snowboundport37/capstone-stuff/wiki/Complete-Tools-Documentation">Current Tools</a></i></b></h3>
 <table><tr><td><ol>
-<li><b>N8N</b>: A Open-source workflow automation platform to simplify deployments</li>
+<li><b>N8N</b>: An Open-source workflow automation platform to simplify deployments</li>
 <li><b>Ansible</b>: The main program which will be used for automating the Proxmox Environment. </li>
 <li><b>Pihole</b>: A DNS blocker which will be used in both the malware environment and the management network</li>
-<li><b>Zeek</b>: This will be enabled for network traffic analysis, connection logging</li>
-<li><b></b>:</li>
-<li><b></b>:</li>
-<li><b></b>:</li>
-<li><b>Tunnel</b>: </li>
+<li><b>Zeek</b>: This will be enabled for network traffic analysis, connection logging between VM's. </li>
+<li><b>KAPE</b>: This will be used for windows artifact collection in order to simplify artifact collection upon malware running. </li>
 </ol></td></tr></table>
 
 <h4><b><i>Current Hardware</i></b></h4>
@@ -35,7 +32,17 @@
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
-</ol></td></tr></table>
+</ol></td></tr></table><hr>
+<h3> Key Components: </h3>
+<table>
+<tr><td>
+<ul>
+<li>Proxmoxs' Inbuilt QM commands will allow for automating deployments and information gathering. </li>
+<li>Proxmoxs' Inbuilt pct and pvecm commands will be used for container and cluster management</li>
+<li></li>
+<li></li>
+</ul>
+</td></tr>
 
 
 
