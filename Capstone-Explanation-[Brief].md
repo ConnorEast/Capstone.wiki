@@ -3,7 +3,7 @@
 <h3><a href="https://github.com/ConnorEast/Capstone/wiki/Capstone-Project-Proposal">Project exploration:</a></h3>
 <span>With the proliferation of malware incidents in both Enterprise and Educational Environments, detection, response, and recovery are paramount. On top of this, the increasing costs surrounding virtualization have led Enterprise and Educational environments to move too different providers. The goal of this project is to create a IAC [Infrastructure As Code] tool that can be used for VM deployments which can be used as a testing environment for artifact collection from multiple malware strains. </span><hr>
 <h3>Practical Application:</h3>
-<span>This project has multiple applications in real world scenarios; from environmental isolation, Network & Infrastructure deployments, and remediation strategy creation. A major benefit to this project is that it will also familiarize the group with ISO/IEC 27035, NIST Frameworks 2.0 and SP 800-61r3, CIS benchmarking, and the MITRE ATT&CK framework.
+<span>This project has multiple applications in real world scenarios; from environmental isolation, Network & Infrastructure deployments, and remediation strategy creation. Another major benefit to this project is that it will also familiarize the group with ISO/IEC 27035, NIST Frameworks 2.0 and SP 800-61r3, CIS benchmarking, and the MITRE ATT&CK framework.
 </span>
 <hr>
 <h3><a href="https://github.com/ConnorEast/Capstone/wiki/Methodology:-Automated-Deployment-&-Malware-Remediation-Tool">Goals:</a></h3>
