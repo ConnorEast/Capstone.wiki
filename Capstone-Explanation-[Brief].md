@@ -30,9 +30,9 @@
 <table><tr><td><ol>
 <li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
 <li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
-<li><b>Server</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Server 1</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Server 2</b>:</li>
 <li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
-<li><b></b>:</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
@@ -43,7 +43,8 @@
 <ul>
 <li>Proxmoxs' Inbuilt QM commands will allow for automating deployments and information gathering. </li>
 <li>Proxmoxs' Inbuilt pct and pvecm commands will be used for container and cluster management. </li>
-<li>Fog Server and </li>
+<li>Ansible for Environment Deployment and Remediation.</li>
+<li>N8N for Frontend Ansible deployments</li>
 <li></li>
 </ul>
 </td></tr>
