@@ -16,7 +16,7 @@
 <li>Rerun environmental creation script and Malware on system before confirming remediation script is functional. </li>
 </ul>
 </span><hr>
-<h3><a href="#">Tools & Hardware:</a></h3>
+<h3><a href="#">Planned Tools & Hardware:</a></h3>
 <h3><b><i><a href="https://github.com/Snowboundport37/capstone-stuff/wiki/Complete-Tools-Documentation">Current Tools</a></i></b></h3>
 <table><tr><td><ol>
 <li><b>N8N</b>: An Open-source workflow automation platform to simplify deployments</li>
