@@ -26,7 +26,7 @@
 <li><b>KAPE</b>: This will be used for windows artifact collection in order to simplify artifact collection upon malware running. </li>
 </ol></td></tr></table>
 
-<h4><b><i>Current Hardware</i></b></h4>
+<h4><b><i><a href="https://github.com/ConnorEast/Capstone/wiki/Hardware-and-Tools">Current Hardware</a></i></b></h4>
 <table><tr><td><ol>
 <li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
 <li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
