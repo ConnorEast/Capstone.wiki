@@ -114,8 +114,8 @@ iface vmbr1 inet static
 <span><b><i>Step 4</i></b>: Create a VM and assign the Newly created network adapter.</span><br><br>
 </td></tr></table><hr>
 
-<h3><b><i></i></b></h3>
-<span></span><br><br>
+<h3><b><i>Proxmox Clustering</i></b></h3>
+<span>Following the receival of server 2 a requirement for this project was to install proxmox on it and cluster join it so it can be used in this project.</span><br><br>
 <table><tr><td>
 <span><b><i>Step 1</i></b>: On your main server Navigate to "Datacenter > Cluster" and select "Create Cluster"</span>
 <i><pre>
@@ -126,8 +126,8 @@ iface vmbr1 inet static
 <i><pre>
 — Copy the join information from server 1 to server 2 inside of the "information" section of the Cluster Join. and select "join cluster".
 </pre></i><br>
-<img src="https://github.com/user-attachments/assets/eeb7f902-45f8-498c-91b1-45b76591bd8d" />
-</td></tr></table><hr><br><br>
+</td></tr></table>
+<img src="https://github.com/user-attachments/assets/eeb7f902-45f8-498c-91b1-45b76591bd8d" /><hr><br><br>
 
 
 
