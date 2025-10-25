@@ -121,7 +121,7 @@ iface vmbr1 inet static
 <i><pre>
 — Inside of the Create Cluster content select the name of what you want the cluster to be called.
 </pre></i>
-<span><b><i>Step 2</i></b>: Following the cluster creation; select "Join information" and copy the "Join information"</span>
+<span><b><i>Step 2</i></b>: Following the cluster creation; select "Join information" and copy the "Join information"</span><br>
 <span><b><i>Step 3</i></b>: Open your secondary server and navigate to "Datacenter > Cluster" and select "Join Cluster"</span>
 <i><pre>
 — Copy the join information from server 1 to server 2 inside of the "information" section of the Cluster Join. and select "join cluster".
