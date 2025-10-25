@@ -13,9 +13,9 @@
 <table><tr><td><ol>
 <li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
 <li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
-<li><b>Server</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Server 1</b>: Refurbished Dell PowerEdge R430</li>
+<li><b>Server 2</b>: Cisco USC 250 M1</li>
 <li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
-<li><b></b>:</li>
 <li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
@@ -113,6 +113,25 @@ iface vmbr1 inet static
 <span><b><i>Step 3</i></b>: Save the document by hitting the ESC key and typing “:wq”</span><br><br>
 <span><b><i>Step 4</i></b>: Create a VM and assign the Newly created network adapter.</span><br><br>
 </td></tr></table><hr>
+
+<h3><b><i></i></b></h3>
+<span></span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: On your main server Navigate to "Datacenter > Cluster" and select "Create Cluster"</span>
+<i><pre>
+— Inside of the Create Cluster content select the name of what you want the cluster to be called.
+</pre></i>
+<span><b><i>Step 2</i></b>: Following the cluster creation; select "Join information" and copy the "Join information"</span>
+<span><b><i>Step 3</i></b>: Open your secondary server and navigate to "Datacenter > Cluster" and select "Join Cluster"</span>
+<i><pre>
+— Copy the join information from server 1 to server 2 inside of the "information" section of the Cluster Join. and select "join cluster".
+</pre></i><br>
+<img src="https://github.com/user-attachments/assets/eeb7f902-45f8-498c-91b1-45b76591bd8d" />
+</td></tr></table><hr><br><br>
+
+
+
+
 
 <h3><b><i>ISO Implementation</i></b></h3>
 <span>This section goes through the process for installing ISO images to Proxmox. ISOs, a system copy/archival file, are necessary for the creation of any VM in Proxmox. Specific ISO’s relate to the manufacturer [Windows, Linux, Mac, et;all]</span><br><br>
