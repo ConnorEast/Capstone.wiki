@@ -197,7 +197,23 @@ iface vmbr1 inet static
 <li>Step 2: Run the following command from the terminal:<span><br> — gpupdate /force</span></li>
 
 </ul></td></tr>
-<br><br></td></tr></table><hr>
+<br><br></td></tr></table>
+<h3><b><i>AD Fix</i></b></h3>
+<span>Given we for the project are not using a licensed Active Directory Virtual machine, the removal of the required key is paramount. below are the steps taken for this. </span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Download Sysinternals</span><br><br>
+<span><b><i>Step 2</i></b>: run a priviledged CMD instance</span><br><br>
+<span><b><i>Step 3</i></b>: From the CMD instance run the following command</span>
+<i><pre>
+— Command: “psexec64.exe -i -d -s cmd.exe”
+</pre></i>
+<span><b><i>Step 4</i></b>: run the following command: </span>
+<i><pre>
+— sc delete WLMS
+</pre></i>
+<span><b><i>Step 5</i></b>: Restart the VM and rebooting should no longer be an issue.</span><br><br>
+</td></tr></table>
+<hr>
 <h3><b><i>Pi-Hole Installation</i></b></h3>
 <span>The purpose of a pihole device is for use as a DNS sinkhole. Essentially it takes known malicious domains and only allows specific activity to enter the network. To begin I created a Kali linux VM located on the 192.168.100.X/24 Network. Originally this box was going to be rocky linux and was planned to be domain joined; however, due to an impromptu network issue I decided to scrap that in favor of Kali Linux. The first necessary step on this box was to add the newest kali GPG keys to the system as I was running an older ISO version; below are the steps used.</span><br><br>
 <table><tr><td>
