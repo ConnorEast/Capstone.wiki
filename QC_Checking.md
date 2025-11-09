@@ -3,7 +3,7 @@
 <span>
 
 <h4>Windows Base</h4>
-<ul></li>Set Registry Key "HKLM\System\CurrentControlSet\Control\SAM:RelaxMinimumPasswordLengthLimits" to 1 [allows complex local passwords (14+)]</li>
+<ol></li>Set Registry Key "HKLM\System\CurrentControlSet\Control\SAM:RelaxMinimumPasswordLengthLimits" to 1 [allows complex local passwords (14+)]</li>
 </li></li>
 </li></li>
 </li></li>
@@ -19,9 +19,9 @@
 </li></li>
 </li></li>
 </li></li>
-</li></li></ul>
+</li></li></ol>
 <h4>Group Policy</h4>
-<ul></li>Passwords must not be reused until a total of 24 unique passwords have been used.</li>
+<ol></li>Passwords must not be reused until a total of 24 unique passwords have been used.</li>
 </li>Maximum password age must be set not more than a year and not less than a day.</li>
 </li>Minimum password length must be 14 or more characters.</li>
 </li>Confirm "Password must meet complexity requirements" is enabled
@@ -41,7 +41,7 @@
 </li></li>
 </li></li>
 </li></li>
-</li></li></ul>
+</li></li></ol>
 </span>
 
 
