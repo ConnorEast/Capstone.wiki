@@ -32,9 +32,9 @@
 <li>Set "Store Passwords using reversible encryption" to disabled</li>
 <li>Confirm "Account lockout duration" is set to 15 or more minutes</li>
 <li>Set Account lockout threshold to 5 or less</li>
-<li></li>
-<li></li>
-<li></li>
+<li>Set "Allow Administrator account lockout" to enabled</li>
+<li>Set "Reset account lockout counter after" between 15-30</li>
+<li>Ensure "Access Credential Manager as a trusted caller" is set to 'no one'</li>
 <li></li>
 <li></li>
 <li></li>
