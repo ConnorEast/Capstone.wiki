@@ -10,12 +10,6 @@ When creating the VM in Proxmox, configure these settings:
 ```
 VM → Hardware → BIOS: OVMF (UEFI)
 ```
-**NOT SeaBIOS (Legacy BIOS)**
-
-- This CANNOT be changed after VM creation
-- Required for Secure Boot and all VBS features
-- SeaBIOS VMs cannot meet CIS requirements
-
 #### Machine Type
 ```
 VM → Hardware → Machine: q35
