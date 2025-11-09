@@ -1,175 +1,428 @@
 <!DOCTYPE html><html><head></head><body>
 <h3>CIS Microsoft Windows 10 Enterprise Benchmark v4.0.0</h3>
 <span>
+CIS-Compliant Windows 10 Image for Proxmox
+VM Configuration and Image Preparation Requirements
+This document outlines the specific steps needed to create a CIS-compliant Windows 10 Enterprise image for deployment on Proxmox VE.
 
-<h4>Windows Base</h4>
-<ol><li>Set Registry Key "HKLM\System\CurrentControlSet\Control\SAM:RelaxMinimumPasswordLengthLimits" to 1 [allows complex local passwords (14+)]</li>
-<table><tr><td>
+PART 1: PROXMOX VM CONFIGURATION (Before Installation)
+1.1 VM Hardware Settings - CRITICAL
+When creating the VM in Proxmox, configure these settings:
+BIOS/Firmware Type
+VM → Hardware → BIOS: OVMF (UEFI)
+NOT SeaBIOS (Legacy BIOS)
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+This CANNOT be changed after VM creation
+Required for Secure Boot and all VBS features
+SeaBIOS VMs cannot meet CIS requirements
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Machine Type
+VM → Hardware → Machine: q35
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Required for modern UEFI features
+i440fx is legacy and has limitations
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+CPU Configuration
+VM → Hardware → Processors
+- Type: host (or specific modern CPU type like x86-64-v2-AES)
+- Enable: CPU flags → +aes (for BitLocker/encryption)
+- Cores: Minimum 2 (4 recommended)
+CRITICAL CPU Flags to Enable:
+bash# Edit VM config file or via GUI
+vmx (Intel VT-x emulation)
+svm (AMD-V emulation) 
+aes (AES-NI for encryption)
+In Proxmox GUI:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Processors → Advanced → CPU Flags → Add:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
++vmx (for Intel hosts)
++svm (for AMD hosts)
++aes
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Or via command line:
+bashqm set <vmid> --cpu host,flags=+aes;+vmx
+# Or for AMD:
+qm set <vmid> --cpu host,flags=+aes;+svm
+Memory
+VM → Hardware → Memory
+- Minimum: 4096 MB (4 GB)
+- Recommended: 8192 MB (8 GB) or more
+- Enable: Ballooning (optional)
+TPM Device (CRITICAL for BitLocker)
+VM → Hardware → Add → TPM State
+- TPM Version: 2.0
+- Storage: Select local storage for TPM state
+IMPORTANT:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+TPM must be added BEFORE Windows installation
+Cannot be added later without issues
+Required for CIS BitLocker requirements (18.10.10.2.14)
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Storage Configuration
+VM → Hardware → Hard Disk
+- Bus/Device: SCSI (VirtIO SCSI)
+- Controller: VirtIO SCSI Single
+- Disk Size: Minimum 60 GB
+- Cache: Write back (for better performance)
+- Discard: Enable (for thin provisioning)
+- SSD Emulation: Enable (optional, for better performance)
+EFI Disk (CRITICAL)
+VM → Hardware → Add → EFI Disk
+- Storage: Same as OS disk storage
+- Pre-Enroll keys: YES (enables Secure Boot)
+- Format: Auto
+IMPORTANT:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Required for UEFI boot
+"Pre-Enroll keys" enables Secure Boot capability
+Cannot be added after installation
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Network Adapter
+VM → Hardware → Network Device
+- Model: VirtIO (paravirtualized)
+- Bridge: vmbr0 (or your network bridge)
+Note: You'll need VirtIO drivers during Windows installation
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+PART 2: WINDOWS INSTALLATION PREPARATION
+2.1 Required Installation Media
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Windows 10 Enterprise ISO (64-bit only)
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+32-bit does not meet CIS requirements
+Professional/Home editions lack some required features
 
-</td></tr></table></ol>
-</span><br><hr>
-<h4>active directory</h4>
-<h4>Group Policy</h4>
-<ol><li>Passwords must not be reused until a total of 24 unique passwords have been used.</li>
-<li>Maximum password age must be set not more than a year and not less than a day.</li>
-<li>Minimum password length must be 14 or more characters.</li>
-<li>Confirm "Password must meet complexity requirements" is enabled
-<br>--- Can contain no more than two consecutive characters from the user account / full name.
-<br>--- Be Six characters in length [Minimum].
-<br>--- Must contain UpperCase, Lowercase, Base 10, and non-alphanumeric characters. In some cases unicode.
-</li>
-<li>Set "Store Passwords using reversible encryption" to disabled</li>
-<table><tr><td>
 
-</td></tr></table>
-<li>Confirm "Account lockout duration" is set to 15 or more minutes</li>
-<table><tr><td>
+VirtIO Drivers ISO (CRITICAL)
 
-</td></tr></table>
-<li>Set Account lockout threshold to 5 or less</li>
-<table><tr><td>
+Download from: https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/
+Required for storage and network during installation
+Latest stable version recommended
 
-</td></tr></table>
-<li>Set "Allow Administrator account lockout" to enabled</li>
-<table><tr><td>
 
-</td></tr></table>
-<li>Set "Reset account lockout counter after" between 15-30</li>
-<table><tr><td>
 
-</td></tr></table>
-<li>Ensure "Access Credential Manager as a trusted caller" is set to 'no one'</li>
-<table><tr><td>
+2.2 Attach Installation Media to VM
+bash# Via Proxmox GUI:
+VM → Hardware → CD/DVD Drive → Use CD/DVD disc image file (iso)
+Select: Windows 10 Enterprise ISO
 
-</td></tr></table>
-<li>Ensure 'Access this computer from the network' is restricted to 'Administrators, Remote Desktop Users'</li>
-<table><tr><td>
+# Add second CD drive for VirtIO drivers:
+VM → Hardware → Add → CD/DVD Drive
+Select: virtio-win.iso
+2.3 Boot Order Configuration
+VM → Options → Boot Order
+1. CD-ROM (Windows ISO)
+2. Hard Disk
 
-</td></tr></table>
-<li>Ensure 'Allow log on through Remote Desktop Services' is set to 'Administrators, Remote Desktop Users'</li>
-<table><tr><td>
+PART 3: WINDOWS INSTALLATION PROCESS
+3.1 Start VM and Begin Installation
+CRITICAL: Ensure VM boots in UEFI mode
 
-</td></tr></table>
-<li>Ensure 'Act as part of the operating system' is set to 'no one'</li>
-<table><tr><td>
+Check VM console during boot
+Should show UEFI boot screen (not BIOS text)
+Windows installer should load
 
-</td></tr></table>
-<li>Ensure 'Adjust memory quotas for a process' is set to 'Administrators, LOCAL SERVICE, NETWORK SERVICE'</li>
-<table><tr><td>
+3.2 Load VirtIO Drivers During Installation
+When you reach "Where do you want to install Windows?" and see no drives:
 
-</td></tr></table>
-<li>Ensure 'Allow log on locally' is set to 'Administrators, Users'</li>
-<table><tr><td>
+Click "Load driver"
+Click "Browse"
+Navigate to the VirtIO CD drive
+Select: vioscsi\w10\amd64 (for storage)
+Click OK and Next
+Repeat for network if needed: NetKVM\w10\amd64
 
-</td></tr></table>
-<li>Ensure 'Back up files and directories' is set to 'Administrators'</li>
-<table><tr><td>
+Now you should see the VirtIO SCSI disk available
+3.3 Disk Partitioning
+Let Windows installer create partitions automatically:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Click "New" → "Apply"
+Windows will create:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+EFI System Partition (ESP) - ~100MB
+Microsoft Reserved (MSR) - ~16MB
+Primary partition (remaining space)
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+OR manually create (Advanced):
+Partition 1: EFI System - 500MB (for BitLocker)
+Partition 2: MSR - 128MB
+Partition 3: Primary - Remaining space
+CRITICAL:
 
-</td></tr></table>
+Partitions will be GPT (automatic with UEFI)
+Do NOT delete the EFI partition
+Larger EFI partition (500MB) recommended for BitLocker
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+3.4 Complete Windows Installation
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Select partition for Windows installation
+Let installation complete
+Choose "Domain join instead" (configure domain later)
+Create temporary local admin account
+Complete OOBE (Out of Box Experience)
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+PART 4: POST-INSTALLATION - IMAGE PREPARATION
+4.1 Install VirtIO Guest Tools
+After Windows boots:
 
-</td></tr></table>
-<li></li>
-<table><tr><td>
+Mount virtio-win.iso to VM
+Run: virtio-win-guest-tools.exe
+Install all components:
 
-</td></tr></table></ol>
+Balloon driver
+SPICE agent (for console)
+QEMU Guest Agent
+All other drivers
+
+
+
+4.2 Install Additional VirtIO Drivers
+Via Device Manager, update drivers for any missing devices using virtio-win.iso
+4.3 Enable and Verify Secure Boot
+In Proxmox host (SSH):
+bash# Check if Secure Boot keys are enrolled
+qm guest exec <vmid> -- powershell.exe -Command "Confirm-SecureBootUEFI"
+Inside Windows VM (PowerShell as Admin):
+powershell# Verify Secure Boot is enabled
+Confirm-SecureBootUEFI
+# Should return: True
+
+# If returns error, Secure Boot is not enabled
+# Verify in msinfo32.exe → System Summary → Secure Boot State
+If Secure Boot is not enabled:
+
+Shutdown VM completely
+In Proxmox: Ensure EFI disk has "Pre-Enroll keys" enabled
+May need to recreate VM with proper settings
+
+4.4 Verify TPM
+PowerShell (Admin):
+powershell# Check TPM presence and status
+Get-Tpm
+
+# Should show:
+# TpmPresent : True
+# TpmReady   : True
+# SpecVersion: 2.0
+If TPM not ready:
+powershell# Initialize TPM
+Initialize-Tpm
+4.5 Verify UEFI and Hardware Compatibility
+PowerShell (Admin):
+powershell# Check firmware type
+$env:firmware_type
+# Should return: UEFI
+
+# Check BitLocker prerequisites
+Get-BitLockerVolume
+# Should show volume ready for encryption
+
+# Check VBS capability
+Get-ComputerInfo | Select-Object DeviceGuard*
+# Check for available security features
+
+# Detailed system info
+msinfo32.exe
+# Verify:
+# - BIOS Mode: UEFI
+# - Secure Boot State: On
+# - Device Encryption Support: Meets Prerequisites
+4.6 CIS Account Configuration (CRITICAL)
+Rename Built-in Administrator Account:
+powershell# PowerShell method
+Rename-LocalUser -Name "Administrator" -NewName "SysAdmin01"
+# (Choose your own non-obvious name)
+
+# Also change description
+Set-LocalUser -Name "SysAdmin01" -Description "System Account"
+# (Generic, non-obvious description)
+Rename Guest Account:
+powershellRename-LocalUser -Name "Guest" -NewName "Visitor01"
+# (Choose your own non-obvious name)
+Via GUI method:
+
+Computer Management → Local Users and Groups → Users
+Right-click Administrator → Rename
+Right-click Administrator (now renamed) → Properties → Change description
+Repeat for Guest account
+
+CIS Sections: 2.3.1.4, 2.3.1.5
+4.7 Install Windows Updates
+powershell# Check for updates
+Install-Module PSWindowsUpdate -Force
+Get-WindowsUpdate
+Install-WindowsUpdate -AcceptAll -AutoReboot
+Or use Windows Update GUI - install ALL updates before creating image
+4.8 Install QEMU Guest Agent (if not done)
+powershell# From virtio-win ISO
+D:\guest-agent\qemu-ga-x86_64.msi
+# Install and verify service is running
+Get-Service QEMU-GA
+4.9 Enable Remote Management (Optional)
+powershell# Enable WinRM for remote management
+Enable-PSRemoting -Force
+
+# Or enable RDP if needed
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+4.10 Pre-configure for Sysprep (Optional but Recommended)
+If creating a template image:
+powershell# Create unattend.xml for Administrator/Guest rename automation
+# Place in C:\Windows\System32\Sysprep\
+Sample unattend.xml snippet for account rename:
+xml<settings pass="oobeSystem">
+    <component name="Microsoft-Windows-Shell-Setup">
+        <UserAccounts>
+            <AdministratorPassword>
+                <Value>YourStrongPassword</Value>
+                <PlainText>false</PlainText>
+            </AdministratorPassword>
+        </UserAccounts>
+    </component>
+</settings>
+
+PART 5: VERIFY CIS HARDWARE REQUIREMENTS
+Before creating the image, verify all hardware requirements are met:
+5.1 Run Verification Script
+PowerShell (Admin):
+powershell# Complete verification script
+Write-Host "=== CIS Windows 10 Hardware Compliance Check ===" -ForegroundColor Cyan
+
+# 1. Check UEFI
+Write-Host "`n1. UEFI Boot Mode:" -ForegroundColor Yellow
+$firmware = $env:firmware_type
+if ($firmware -eq "UEFI") {
+    Write-Host "   PASS - UEFI mode enabled" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - Not UEFI (Legacy BIOS detected)" -ForegroundColor Red
+}
+
+# 2. Check Secure Boot
+Write-Host "`n2. Secure Boot:" -ForegroundColor Yellow
+try {
+    $secureboot = Confirm-SecureBootUEFI
+    if ($secureboot) {
+        Write-Host "   PASS - Secure Boot enabled" -ForegroundColor Green
+    } else {
+        Write-Host "   FAIL - Secure Boot disabled" -ForegroundColor Red
+    }
+} catch {
+    Write-Host "   FAIL - Secure Boot not available" -ForegroundColor Red
+}
+
+# 3. Check TPM
+Write-Host "`n3. TPM 2.0:" -ForegroundColor Yellow
+$tpm = Get-Tpm
+if ($tpm.TpmPresent -and $tpm.TpmReady) {
+    Write-Host "   PASS - TPM Present and Ready (Version: $($tpm.SpecVersion))" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - TPM not present or not ready" -ForegroundColor Red
+}
+
+# 4. Check 64-bit
+Write-Host "`n4. 64-bit Operating System:" -ForegroundColor Yellow
+$arch = (Get-WmiObject Win32_OperatingSystem).OSArchitecture
+if ($arch -eq "64-bit") {
+    Write-Host "   PASS - 64-bit Windows" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - 32-bit Windows (not supported)" -ForegroundColor Red
+}
+
+# 5. Check Virtualization
+Write-Host "`n5. Virtualization Support:" -ForegroundColor Yellow
+$hyperv = Get-ComputerInfo | Select-Object -ExpandProperty HyperVRequirementVirtualizationFirmwareEnabled
+if ($hyperv) {
+    Write-Host "   PASS - CPU virtualization enabled" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - CPU virtualization not enabled" -ForegroundColor Red
+}
+
+# 6. Check VBS Capability
+Write-Host "`n6. Virtualization-Based Security:" -ForegroundColor Yellow
+$vbs = Get-ComputerInfo | Select-Object DeviceGuard*
+if ($vbs.DeviceGuardAvailableSecurityProperties -match "Hypervisor") {
+    Write-Host "   PASS - VBS capable" -ForegroundColor Green
+} else {
+    Write-Host "   WARNING - VBS may not be fully supported" -ForegroundColor Yellow
+}
+
+# 7. Check BitLocker Readiness
+Write-Host "`n7. BitLocker Prerequisites:" -ForegroundColor Yellow
+$bl = Get-BitLockerVolume -MountPoint C:
+if ($bl.ProtectionStatus -eq "Off") {
+    Write-Host "   PASS - BitLocker ready (not yet enabled)" -ForegroundColor Green
+} else {
+    Write-Host "   Status: $($bl.ProtectionStatus)" -ForegroundColor Yellow
+}
+
+# 8. Check Account Renames
+Write-Host "`n8. Account Configuration:" -ForegroundColor Yellow
+$adminExists = Get-LocalUser | Where-Object {$_.Name -eq "Administrator"}
+$guestExists = Get-LocalUser | Where-Object {$_.Name -eq "Guest"}
+if (-not $adminExists) {
+    Write-Host "   PASS - Administrator account renamed" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - Administrator account NOT renamed" -ForegroundColor Red
+}
+if (-not $guestExists) {
+    Write-Host "   PASS - Guest account renamed" -ForegroundColor Green
+} else {
+    Write-Host "   FAIL - Guest account NOT renamed" -ForegroundColor Red
+}
+
+Write-Host "`n=== Verification Complete ===" -ForegroundColor Cyan
+Save as C:\CIS-Verify.ps1 and run before image creation
+
+PART 6: CREATE THE IMAGE/TEMPLATE
+Option A: Convert VM to Template (Recommended)
+After all configuration is complete:
+
+Shutdown the VM completely
+
+bash   qm shutdown <vmid>
+
+Convert to template:
+
+bash   qm template <vmid>
+
+Clone template for new VMs:
+
+bash   qm clone <vmid> <newvmid> --name "Win10-CIS-001" --full
+Option B: Sysprep for Deployment
+Inside Windows before creating image:
+powershell# Run Sysprep
+C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown
+After sysprep completes:
+
+VM will shutdown automatically
+Convert to template or backup the disk image
+Clone for new deployments
+
+IMPORTANT: If using Sysprep:
+
+Account renames may need to be scripted in unattend.xml
+Or apply via Group Policy after domain join
+Or use configuration management tools
+
+
+PART 7: DEPLOYMENT CHECKLIST
+When deploying from your image/template:
+For Each New VM:
+
+ Clone from template (full clone, not linked)
+ Verify UEFI boot mode
+ Verify Secure Boot enabled
+ Verify TPM 2.0 present
+ Verify accounts are renamed (Administrator, Guest)
+ Apply domain join and GPO policies
+ Enable BitLocker on system drive
+ Run Windows Updates
+ Verify VBS/Credential Guard status (if using NG profile)
+ Run CIS compliance scan
+</span>
 </body></html>
