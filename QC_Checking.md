@@ -2,101 +2,19 @@
 <h3>CIS Microsoft Windows 10 Enterprise Benchmark v4.0.0</h3>
 <span>
 <h4>Windows 10 VM<</h4>
-### 1.1 VM Hardware Settings - CRITICAL
-
-When creating the VM in Proxmox, configure these settings:
-
-#### BIOS/Firmware Type
-```
-VM → Hardware → BIOS: OVMF (UEFI)
-```
-#### Machine Type
-```
-VM → Hardware → Machine: q35
-```
-- Required for modern UEFI features
-- i440fx is legacy and has limitations
-
-#### CPU Configuration
-```
-VM → Hardware → Processors
-- Type: host (or specific modern CPU type like x86-64-v2-AES)
-- Enable: CPU flags → +aes (for BitLocker/encryption)
-- Cores: Minimum 2 (4 recommended)
-```
-
-**CRITICAL CPU Flags to Enable:**
-```bash
-# Edit VM config file or via GUI
-vmx (Intel VT-x emulation)
-svm (AMD-V emulation) 
-aes (AES-NI for encryption)
-```
-
-In Proxmox GUI:
-- Processors → Advanced → CPU Flags → Add:
-  - `+vmx` (for Intel hosts)
-  - `+svm` (for AMD hosts)
-  - `+aes`
-
-Or via command line:
-```bash
-qm set <vmid> --cpu host,flags=+aes;+vmx
-# Or for AMD:
-qm set <vmid> --cpu host,flags=+aes;+svm
-```
-
-#### Memory
-```
-VM → Hardware → Memory
-- Minimum: 4096 MB (4 GB)
-- Recommended: 8192 MB (8 GB) or more
-- Enable: Ballooning (optional)
-```
-
-#### TPM Device (CRITICAL for BitLocker)
-```
-VM → Hardware → Add → TPM State
-- TPM Version: 2.0
-- Storage: Select local storage for TPM state
-```
-
-**IMPORTANT:** 
-- TPM must be added BEFORE Windows installation
-- Cannot be added later without issues
-- Required for CIS BitLocker requirements (18.10.10.2.14)
-
-#### Storage Configuration
-```
-VM → Hardware → Hard Disk
-- Bus/Device: SCSI (VirtIO SCSI)
-- Controller: VirtIO SCSI Single
-- Disk Size: Minimum 60 GB
-- Cache: Write back (for better performance)
-- Discard: Enable (for thin provisioning)
-- SSD Emulation: Enable (optional, for better performance)
-```
-
-#### EFI Disk (CRITICAL)
-```
-VM → Hardware → Add → EFI Disk
-- Storage: Same as OS disk storage
-- Pre-Enroll keys: YES (enables Secure Boot)
-- Format: Auto
-```
-
-**IMPORTANT:**
-- Required for UEFI boot
-- "Pre-Enroll keys" enables Secure Boot capability
-- Cannot be added after installation
-
-#### Network Adapter
-```
-VM → Hardware → Network Device
-- Model: VirtIO (paravirtualized)
-- Bridge: vmbr0 (or your network bridge)
-```
-
+<table><tr><th>Hardware</th><th>Setting</th></tr>
+<tr><td>Bios/Firmware</td><td>OVMF (UEFI)</td></tr>
+<tr><td>Machine Type</td><td><span>Machine: q35<br> --Required for modern UEFI features.<br> --i440fx is legacy and has limitations </span></td></tr>
+<tr><td>CPU Configuration</td><td>--Processor type: x86-64-v2-AES<br>--cores 2</td></tr>
+<tr><td>Memory</td><td>-- Minimum: 4096MB <br>-- Recommended: 8192MB</td></tr>
+<tr><td>TPM Device</td><td>Must be added before windows installation in order to meet CIS Bitlocker requirements</td></tr>
+<tr><td>Hard Disk</td><td>-- Bus: IDE0<br>-- Controller: VirtI0 SCSI Single<br>-- Disk Size: 60GB<br>-- SSD Emulation</td></tr>
+</table>
+<table><tr><th>Software</th><th>Settings</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 **Note:** You'll need VirtIO drivers during Windows installation
 
 ---
