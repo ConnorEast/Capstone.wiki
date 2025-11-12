@@ -21,6 +21,12 @@
 <br>-- Get-WindowsUpdate
 <br>-- Install-WindowsUpdate -AcceptAll -AutoReboot
 </td></tr>
+<tr><td>SoftWare Removal</td><td>The following content should be removed:
+<br>-- Adware:
+<br>-- Trialware:
+<br>-- Utility Apps:
+<br>-- Unneccessary applications:
+</td></tr>
 </table>
 <table><tr><th>Users</th><th>commands</th></tr>
 <tr><td>All base accounts must have their usernames changed</td><td>
