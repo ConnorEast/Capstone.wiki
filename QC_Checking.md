@@ -13,6 +13,7 @@
 <tr><td>Hard Disk</td><td>-- Bus: IDE0<br>-- Controller: VirtI0 SCSI Single<br>-- Disk Size: 60GB<br>-- SSD Emulation</td></tr>
 <tr><td>EFI Disk</td><td>-- Storage: [Same as OS]<br>-- Pre-Enrolled keys: yes<br>-- Format: Auto</td></tr>
 </table>
+<span>OVMF enables UEFI and Secure Boot (required for VBS/Credential Guard). Q35 supports modern UEFI features. TPM 2.0 mandatory for BitLocker without exemptions. EFI disk with pre-enrolled keys enables Secure Boot. AES CPU supports encryption. These meet CIS sections 18.9.5.x (VBS), 18.10.10.2.14 (TPM/BitLocker), and foundational UEFI requirements.</span>
 <table><tr><th>Software</th><th>Settings</th></tr>
 <tr><td>Drivers:</td><td>-- Install Virtio Drivers.<br>-- Install Qemu Quest Agent.<br>-- </td></tr>
 <tr><td>Flags:</td><td>
