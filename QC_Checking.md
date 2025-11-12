@@ -27,8 +27,8 @@
 <br>-- Get-WindowsUpdate
 <br>-- Install-WindowsUpdate -AcceptAll -AutoReboot
 </td></tr>D
-<tr><td>SoftWare Removal</td><td>The following content should be removed:
-<br><b>BloatWare</b>
+<tr><td>SoftWare Removal</td><td>
+<b>BloatWare</b>
 <br>-- Get-AppxPackage *xbox* | Remove-AppxPackage
 <br>-- Get-AppxPackage *zunemusic* | Remove-AppxPackage
 <br>-- Get-AppxPackage *windowsmaps* | Remove-AppxPackage
