@@ -48,6 +48,6 @@
 </table>
 <h5>User Explanation</h5>
 <span>Local user accounts are a main attack vector for attackers and as such are required to be changed prior to deployment (CIS 2.3.1.4 and 2.3.1.5 Requirements) </span><br><br>
-
-</table>
+<hr>
+<h2>CIS Microsoft Windows 10 Enterprise Benchmark v4.0.0</h2>
 </body></html>
