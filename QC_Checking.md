@@ -16,7 +16,7 @@
 <table><tr><th>Software</th><th>Settings</th></tr>
 <tr><td>Drivers:</td><td>-- Install Virtio Drivers.<br>-- Install Qemu Quest Agent.<br>-- </td></tr>
 <tr><td>Flags:</td><td>
-<br>--<b>Intel:</b> qm set <vmid> --cpu x86-64-v2-AES,flags=+vmx;+aes
+--<b>Intel:</b> qm set <vmid> --cpu x86-64-v2-AES,flags=+vmx;+aes
 <br>--<b>AMD:</b> qm set <vmid> --cpu x86-64-v2-AES,flags=+svm;+aes
 
 </td></tr>
