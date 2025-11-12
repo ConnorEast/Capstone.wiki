@@ -14,7 +14,7 @@
 <tr><td>EFI Disk</td><td>-- Storage: [Same as OS]<br>-- Pre-Enrolled keys: yes<br>-- Format: Auto</td></tr>
 </table>
 <p></p>
-<span>OVMF enables UEFI and Secure Boot (required for VBS/Credential Guard). Q35 supports modern UEFI features. TPM 2.0 mandatory for BitLocker without exemptions. EFI disk with pre-enrolled keys enables Secure Boot. AES CPU supports encryption. These meet CIS sections 18.9.5.x (VBS), 18.10.10.2.14 (TPM/BitLocker), and foundational UEFI requirements.</span><br>
+<span>OVMF enables UEFI and Secure Boot (required for VBS/Credential Guard). Q35 supports modern UEFI features. TPM 2.0 mandatory for BitLocker without exemptions. EFI disk with pre-enrolled keys enables Secure Boot. AES CPU supports encryption. These meet CIS sections 18.9.5.x (VBS), 18.10.10.2.14 (TPM/BitLocker), and foundational UEFI requirements.</span><br><br>
 <table><tr><th>Software</th><th>Settings</th></tr>
 <tr><td>Drivers:</td><td>-- Install Virtio Drivers.<br>-- Install Qemu Quest Agent.<br>-- </td></tr>
 <tr><td>Flags:</td><td>
@@ -36,6 +36,7 @@
 <br>-- Get-AppxPackage *officehub* | Remove-AppxPackage
 </td></tr>
 </table>
+<span>CPU flags +vmx/+svm enable Virtualization Based Security and Credential Guard (CIS 18.9.5.x requirements). AES flag supports BitLocker encryption. Windows Updates ensure latest security patches per CIS recommendations. Bloatware removal reduces attack surface and unnecessary services, aligning with CIS security hardening principles by minimizing installed applications and potential vulnerabilities.</span><br><br>
 <table><tr><th>Users</th><th>commands</th></tr>
 <tr><td>All base accounts must have their usernames changed</td><td>
 -- Rename-LocalUser -Name "Administrator" -NewName "[chooseName]"
