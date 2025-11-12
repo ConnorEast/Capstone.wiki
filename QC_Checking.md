@@ -14,6 +14,7 @@
 <tr><td>EFI Disk</td><td>-- Storage: [Same as OS]<br>-- Pre-Enrolled keys: yes<br>-- Format: Auto</td></tr>
 </table>
 <p></p>
+<h5>Hardware</h5>
 <span>OVMF enables UEFI and Secure Boot (required for VBS/Credential Guard). Q35 supports modern UEFI features. TPM 2.0 mandatory for BitLocker without exemptions. EFI disk with pre-enrolled keys enables Secure Boot. AES CPU supports encryption. These meet CIS sections 18.9.5.x (VBS), 18.10.10.2.14 (TPM/BitLocker), and foundational UEFI requirements.</span><br><br>
 <table><tr><th>Software</th><th>Settings</th></tr>
 <tr><td>Drivers:</td><td>-- Install Virtio Drivers.<br>-- Install Qemu Quest Agent.<br>-- </td></tr>
@@ -36,6 +37,7 @@
 <br>-- Get-AppxPackage *officehub* | Remove-AppxPackage
 </td></tr>
 </table>
+<h5>Software Explanation</h5>
 <span>CPU flags +vmx/+svm enable Virtualization Based Security and Credential Guard (CIS 18.9.5.x requirements). AES flag supports BitLocker encryption. Windows Updates ensure latest security patches per CIS recommendations. Bloatware removal reduces attack surface and unnecessary services, aligning with CIS security hardening principles by minimizing installed applications and potential vulnerabilities.</span><br><br>
 <table><tr><th>Users</th><th>commands</th></tr>
 <tr><td>All base accounts must have their usernames changed</td><td>
@@ -43,7 +45,9 @@
 <br>-- Set-LocalUser -Name "SysAdmin01" -Description "[chooseName]"
 <br>-- Rename-LocalUser -Name "Guest" -NewName "[chooseName]"
 </td></tr>
-
+</table>
+<h5>User Explanation</h5>
+<span>Local user accounts are a main attack vector for attackers and as such are required to be changed prior to deployment (CIS 2.3.1.4 and 2.3.1.5 Requirements) </span><br><br>
 
 </table>
 </body></html>
