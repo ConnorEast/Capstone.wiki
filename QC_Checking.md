@@ -20,15 +20,12 @@
 <tr><td>Flags:</td><td>
 --<b>Intel:</b> qm set <vmid> --cpu x86-64-v2-AES,flags=+vmx;+aes
 <br>--<b>AMD:</b> qm set <vmid> --cpu x86-64-v2-AES,flags=+svm;+aes
-
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
 <tr><td>Windows Update</td><td>You must check for the newest Windows Updates. You can do this by: 
 <br>-- Install-Module PSWindowsUpdate -force
 <br>-- Get-WindowsUpdate
 <br>-- Install-WindowsUpdate -AcceptAll -AutoReboot
-</td></tr>D
+</td></tr>
 <tr><td>SoftWare Removal</td><td>
 <b>BloatWare</b>
 <br>-- Get-AppxPackage *xbox* | Remove-AppxPackage
