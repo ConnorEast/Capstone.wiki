@@ -1,11 +1,9 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>CIS Benchmark Requirements Comparison</title>
-</head>
+
 <body>
 
-<div>
+
     <h1>CIS Benchmark Requirements Comparison</h1>
     <h2>Proxmox VM Configuration for CIS Compliance</h2>
     
