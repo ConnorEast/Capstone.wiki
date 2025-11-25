@@ -258,7 +258,13 @@ iface vmbr1 inet static
 — sudo npm install -g n8n
 — which n8n [/usr/local/bin/n8n]
 </pre></i><br>
-<span><b><i>Step 5</i></b>: Ansible Host File:</span><br>
+<span><b><i>Step 5</i></b>: Create the Ansible Host File:</span><br>
+<i><pre>
+— cd ~/ansible/inventory
+— nano hosts
+— [Insert the servers and a specified port range]
+— ansible ProxmoxHosts -m ping
+</pre></i><br>
 <span><b><i>Step 6</i></b>: </span><br>
 <span><b><i>Step 7</i></b>: </span><br>
 <span><b><i>Step 8</i></b>: .</span><br>
@@ -267,4 +273,25 @@ iface vmbr1 inet static
 <span><b><i>Step 11</i></b>: </span><br>
 <span><b><i>Step 12</i></b>: </span>
 </td></tr></table><hr>
+
+
+
+<h3><b><i>Installing & implementing Git/i></b></h3>
+<span>This sector will go over the installation process of git. This will simply be used for pushing and pulling script to the "code" section of the capstone page
+</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Installing git.</span><br>
+<i><pre>
+— 
+— 
+— 
+</pre></i><br>
+<span><b><i>Step 2</i></b>: Implementing git.</span><br>
+<i><pre>
+— 
+— 
+— 
+</pre></i><br>
+<span><b><i>Step 3</i></b>: Install Ansible</span><br>
+
 </body></html>
