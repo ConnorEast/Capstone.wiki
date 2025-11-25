@@ -278,7 +278,7 @@ iface vmbr1 inet static
 
 
 
-<h3><b><i>Installing & implementing Git/i></b></h3>
+<h3><b><i>Installing & implementing Git</i></b></h3>
 <span>This sector will go over the installation process of git. This will simply be used for pushing and pulling script to the "code" section of the capstone page
 </span><br><br>
 <table><tr><td>
