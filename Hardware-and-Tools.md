@@ -7,8 +7,9 @@
 <tr><td>Kasa Smart WIFI Plug mini:</td><td>This is used to allow remote control of the servers to decrease overconsumption of electricity. In a production environment this would not be used, however; for this project it is useful.</td></tr>
 <tr><td>Refurbished Dell PowerEdge R430 Server</td><td>This 13th generation Dell server, is to be used as the main cluster Proxmox server. Its main purpose will be for holding major infrastructure which needs to be maintained. This includes any tunnels, VPNs, Scripts, et;all.</td></tr>
 <tr><td>Server2</td><td>This server is too be used as a secondary Proxmox instance which has been cluster joined to the PowerEdge R430. This server will be the location in which deployments occur.</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td>CloudFlare Tunnel</td><td></td></tr>
+<tr><td>Software</td><td>Purpose</td></tr>
+<tr><td>CloudFlare Tunnel</td><td>Used for remote access through URL integration. This improves security as the tunnel is only available when the servers are online.</td></tr>
+<tr><td>Wireguard</td><td>Used for remote access for the sole purpose of installing ISO images remotely.</td></tr>
 </table>
 
 
