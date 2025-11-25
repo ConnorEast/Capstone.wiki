@@ -282,16 +282,21 @@ iface vmbr1 inet static
 <table><tr><td>
 <span><b><i>Step 1</i></b>: Installing git.</span><br>
 <i><pre>
-— 
-— 
-— 
+— sudo apt install git
+— ssh-keygen -t ed25519 -C "[MyEmail.Connor]"
+— cat ~/.ssh/id_rsa.pub
 </pre></i><br>
-<span><b><i>Step 2</i></b>: Implementing git.</span><br>
+<span><b><i>Step 2</i></b>: Implementing git key</span><br>
 <i><pre>
-— 
-— 
-— 
+— [Github > Profile > Settings > SSH and GPG Keys]
+— Select "New SSH key"
+— Add a title, the authentication type, and copy your public key into the Key sector.
 </pre></i><br>
-<span><b><i>Step 3</i></b>: Install Ansible</span><br>
+<span><b><i>Step 3</i></b>: Installing Github Connection</span><br>
+<i><pre>
+— git clone git@github.com:<i>[User]</i>/<i>[Container]</i>
+— git pull [used to pull updates]
+— git push [used to push updates]
+</pre></i><br>
 
 </body></html>
