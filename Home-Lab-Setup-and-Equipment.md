@@ -267,19 +267,13 @@ iface vmbr1 inet static
 </pre></i><br>
 <span><b><i>Step 6</i></b>: Firewall Port-Forwarding</span><br>
 <i><pre>
-— Navigate to "https://192.168.100.1"
-— Navigate to "Network > Firewall > Port Forwards"
-— 
-— 
+— Navigate to "https://192.168.100.1".
+— Navigate to "Network > Firewall > Port Forwards".
+— Insert a port forward name, protocol, external zone/port, internal zone/port, and the ip of the proxmox host.
+— Click Add > Save & Apply
 </pre></i><br>
-<span><b><i>Step 7</i></b>: Script Testing</span><br>
+<span><b><i>Step 7</i></b>: Script Confirmation Testing</span><br>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f44c6155-9ed0-4636-8b67-ce9282e73090" />
-
-<span><b><i>Step 8</i></b>: .</span><br>
-<span><b><i>Step 9</i></b>: </span><br>
-<span><b><i>Step 10</i></b>: </span><br>
-<span><b><i>Step 11</i></b>: </span><br>
-<span><b><i>Step 12</i></b>: </span>
 </td></tr></table><hr>
 
 
