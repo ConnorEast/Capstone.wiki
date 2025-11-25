@@ -31,9 +31,12 @@
 <li><b>Router</b>: TP-Link AX5400 WiFi 6 Router</li>
 <li><b>Distribution Switch</b>: Pre-owned Catalyst 2960-CX</li>
 <li><b>Server 1</b>: Refurbished Dell PowerEdge R430</li>
-<li><b>Server 2</b>:</li>
+<li><b>Server 2</b>: Name Unknown <br>
+<span>--- MotherBoard Manufacturer: Gigabyte Technology Co., Ltd.</span>
+<span>--- MotherBoard Model: B365M DS3H</span>
+<span>--- MotherBoard chipset: Intel B365</span></li>
+<li><b>Server 3</b>: </li>
 <li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
-<li><b></b>:</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
 </ol></td></tr></table><hr>
