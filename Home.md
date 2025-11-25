@@ -33,8 +33,8 @@
 <li><b>Server 1</b>: Refurbished Dell PowerEdge R430</li>
 <li><b>Server 2</b>: Name Unknown <br>
 <span>--- MotherBoard Manufacturer: Gigabyte Technology Co., Ltd.</span>
-<span>--- MotherBoard Model: B365M DS3H</span>
-<span>--- MotherBoard chipset: Intel B365</span></li>
+<br><span>--- MotherBoard Model: B365M DS3H</span>
+<br><span>--- MotherBoard chipset: Intel B365</span></li>
 <li><b>Server 3</b>: </li>
 <li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
 <li><b></b>:</li>
