@@ -35,7 +35,7 @@
 <span>--- MotherBoard Manufacturer: Gigabyte Technology Co., Ltd.</span>
 <br><span>--- MotherBoard Model: B365M DS3H</span>
 <br><span>--- MotherBoard chipset: Intel B365</span></li>
-<li><b>Server 3</b>: </li>
+<li><b>Server 3</b>: Cisco UCS C250 M1</li>
 <li><b>Plug</b>: Kasa Smart Wifi Plug Mini</li>
 <li><b></b>:</li>
 <li><b>Tunnel</b>: CloudFlare based tunnel with self owned DNS</li>
@@ -47,7 +47,9 @@
 <li>Proxmoxs' Inbuilt QM commands will allow for automating deployments and information gathering. </li>
 <li>Proxmoxs' Inbuilt pct and pvecm commands will be used for container and cluster management. </li>
 <li>Ansible for Environment Deployment and Remediation.</li>
-<li>N8N for Frontend Ansible deployments</li>
+<li>N8N for Frontend Ansible deployments <br>
+<span>--- All ansible scripts can be found <a href="https://github.com/ConnorEast/Capstone">here</a>.</span>
+</li>
 <li></li>
 </ul>
 </td></tr>
