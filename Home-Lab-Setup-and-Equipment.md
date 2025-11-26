@@ -299,7 +299,7 @@ iface vmbr1 inet static
 — git clone git@github.com:<i>[User]</i>/<i>[Container]</i>
 — git pull [used to pull updates]
 — git push [used to push updates]
-</pre></i><br>
+</pre></i></table><br>
 
 <h3><b><i>Cape Server Creation</i></b></h3>
 <span>This sector will be discussing the installation and use cases of a CAPE [configuration and Payload Extraction] server. This will be used to analyze malware samples prior to the installation of the malware used in each deployment. This will be downloaded on an Ubuntu VM
