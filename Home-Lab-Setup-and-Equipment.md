@@ -301,4 +301,27 @@ iface vmbr1 inet static
 — git push [used to push updates]
 </pre></i><br>
 
+<h3><b><i>Cape Server Creation</i></b></h3>
+<span>This sector will be discussing the installation and use cases of a CAPE [configuration and Payload Extraction] server. This will be used to analyze malware samples prior to the installation of the malware used in each deployment. This will be downloaded on an Ubuntu VM
+</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Install the base Requirements</span><br>
+<i><pre>
+— sudo apt update && sudo apt upgrade -y
+— sudo apt install git
+— git clone https://github.com/kevoreilly/CAPEv2.git
+— cd CAPEv2
+— sudo ./installer/cape2.sh all
+</pre></i><br>
+<span><b><i>Step 2</i></b>: Update the Configurations</span><br>
+<i><pre>
+— 
+</pre></i><br>
+<span><b><i>Step 3</i></b>: Enable the Cape Service</span><br>
+<i><pre>
+— poetry run python utils/community.py -waf
+— poetry run python cuckoo.py
+</pre></i><br>
+
+
 </body></html>
