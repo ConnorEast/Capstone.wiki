@@ -312,6 +312,7 @@ iface vmbr1 inet static
 — git clone https://github.com/kevoreilly/CAPEv2.git
 — cd CAPEv2
 — sudo ./installer/cape2.sh all
+— sudo ./installer/kvm-qemu.sh administrator
 </pre></i><br>
 <span><b><i>Step 2</i></b>: Update the Configurations</span><br>
 <i><pre>
