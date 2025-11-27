@@ -314,8 +314,18 @@ iface vmbr1 inet static
 — sudo ./installer/cape2.sh all
 — sudo ./installer/kvm-qemu.sh administrator
 </pre></i><br>
-<span><b><i>Step 2</i></b>: Update the Configurations</span><br>
+<span><b><i>Step 2</i></b>: Prerequisites</span><br>
 <i><pre>
+— wget [location of windows 10 ISO]
+— sudo apt install virt-manager
+— systemctl start libvirtd [required for virt-manager functionality]
+</pre></i><br>
+<span><b><i>Step 2</i></b>: Windows Virtual Machine</span><br>
+<i><pre>
+— sudo virt-manager
+— [file > add connection] host: Qemu/KVM > connect
+— [file > New Virtual Machine > local install media > browse [win10 iso] > Forward]
+— 
 — 
 </pre></i><br>
 <span><b><i>Step 3</i></b>: Enable the Cape Service</span><br>
