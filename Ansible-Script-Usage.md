@@ -8,11 +8,14 @@
 
 <br><hr><h3>-- Integrity Scripts<h3>
 <h4>VM Hash integrity [localhost/connor]</h4>
+<h4>The following script collects the sha256 hash of each BaseVM. This will be used for integrity verification. by having the sha256 hash of each base VM you will be able to check the hash prior to deployments. this will confirm the base VMs haven't been modified prior to application. </h4>
 <pre>ansible-playbook -i hosts ../playbooks/proxHost/integrity/baseVMs-Sha256Collection.yaml</pre>
 <br><hr><h3>-- Reconnaissance scripts </h3>
 <h4>IP Collection Script [all hosts]</h4>
+<p>This script collects the IPs of all active VMs on all hosts and centralizes them into a central temporary document. This will be used for both network mapping. The script requires the qemu agent to be installed on all VMs.</p>
 <pre>ansible-playbook -i hosts ../playbooks/proxHost/recon/IP_collect.yaml</pre>
 <h4>Qemu Agent Check [all hosts]</h4>
+<p>This script sets all VM's on all hosts as active QEMU agent hosts. It does not install QEMU on each VM, it simply sets the flag required for the qm agent to function.</p>
 <pre>ansible-playbook -i hosts ../playbooks/proxHost/recon/QemuAgent_online.yaml</pre>
 
 
