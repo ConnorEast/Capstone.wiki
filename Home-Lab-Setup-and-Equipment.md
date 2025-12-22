@@ -130,9 +130,6 @@ iface vmbr1 inet static
 <img src="https://github.com/user-attachments/assets/eeb7f902-45f8-498c-91b1-45b76591bd8d" /><hr><br><br>
 
 
-
-
-
 <h3><b><i>ISO Implementation</i></b></h3>
 <span>This section goes through the process for installing ISO images to Proxmox. ISOs, a system copy/archival file, are necessary for the creation of any VM in Proxmox. Specific ISO’s relate to the manufacturer [Windows, Linux, Mac, et;all]</span><br><br>
 <table><tr><td>
@@ -141,6 +138,31 @@ iface vmbr1 inet static
 <span><b><i>Step 3</i></b>: On the popup labeled “upload” select the file path to the ISO you wish to transfer.</span><br><br>
 <span><b><i>Step 4</i></b>: Wait for the upload to complete before continuing this process until all the iso’s have been downloaded to the server.</span><br><br>
 </td></tr></table><hr>
+<br>
+<h3><b><i>NFS Storage Setup</i></b></h3>
+<span>This setup is required for proper functionality of ansible based deployments. All template VM's will be stored on a NFS storage connected device. The purpose is for centralization and allows for each server to have access to base images.</span><br><br>
+<table><tr><td>
+<span><b><i>Step 1</i></b>: Insert 4TB drive into server and attach storage to motherboard and power</span><br><br>
+<span><b><i>Step 2</i></b>: Locate storage on proxmox host with the command</span><br><br>
+<i><pre>- lsblk</pre></i>
+<span><b><i>Step 3</i></b>: Run the following commands to empty the drive and map it to a target storage location.</span><br><br>
+<i><pre>- mkdir -p /mnt/shared-storage
+- mount [Insert storage location from lsblk] /mnt/shared-storage
+- blkid /dev/sda
+- echo "UUID=YOUR-UUID-HERE /mnt/shared-storage ext4 defaults 0 2" >> /etc/fstab</pre></i>
+<span><b><i>Step 4</i></b>: Install the NFS server</span><br><br>
+<i><pre>
+- apt install nfs-kernel-server -y
+- echo "/mnt/shared-storage [Insert-Host-Network](rw,sync,no_subtree_check,no_root_squash)" >> /etc/exports
+- exportfs -a
+- systemctl restart nfs-kernel-server.service
+- systemctl enable nfs-kernel-server.service
+</pre></i>
+<span><b><i>Step 5</i></b>: Attach storage to proxnodes</span><br><br>
+
+</td></tr></table>
+
+
 
 <h3><b><i>OpenWRT Installation</i></b></h3>
 <span>OpenWRT is a customizable open source linux distribution used in devices such as routers. OpenWRT allows for full writability and management which means it allows the user to tailor their devices to their needs. Below are the steps required to install the image on your Proxmox Server</span><br><br>
