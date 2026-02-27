@@ -3,8 +3,8 @@
 <br><hr><h3>-- Deployment Scripts<h3>
 <h4>Deployment 2 script [localhost/connor]</h4>
 <p>The following command runs a script which clones an environment for deployment 2 specifically. It pulls users and IP scopes from a roaster list and then actively creates vms for each user, puts them into a pool.</p>
-<pre>ansible-playbook -i hosts ../playbooks/proxHost/deployment/deployment2/deployment2.yaml</pre>
 <img width="1065" height="578" alt="image" src="https://github.com/user-attachments/assets/3e634bba-5d20-4d42-8ded-f89d110e3d89" />
+<pre>ansible-playbook -i hosts ../playbooks/proxHost/deployment/deployment2/deployment2.yaml</pre>
 <h4>Network Configuration script</h4>
 <p>The following command runs a script which assigns ip's within a specified schema to each vm on a specific network. In this case 192.168.10.1/24</p>
 <img width="861" height="219" alt="image" src="https://github.com/user-attachments/assets/d30e6ea4-77d3-40af-8ba1-e6a4e3e6b133" />
