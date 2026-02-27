@@ -5,7 +5,11 @@
 <p>The following command runs a script which clones a singular vm. The box which is cloned is chosen based off of the VMID of the template vm. This is currently hard coded into the script.</p>
 <pre>ansible-playbook -i hosts ../playbooks/proxHost/deployment/singularVM-Deployment.yaml</pre>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1fd95f9-0467-44f5-80da-6bcef8127bff" />
-
+<hr>
+<h4>Network Configuration script</h4>
+<p>The following command runs a script which assigns ip's within a specified schema to each vm on a specific network. In this case 192.168.10.1/24</p>
+<img width="861" height="219" alt="image" src="https://github.com/user-attachments/assets/d30e6ea4-77d3-40af-8ba1-e6a4e3e6b133" />
+<pre>ansible-playbook -i hosts ../playbooks/proxHost/ip-set/proxmox_eth5_assign.yaml</pre>
 <br><hr><h3>-- Integrity Scripts<h3>
 <h4>VM Hash integrity [localhost/connor]</h4>
 <h4>The following script collects the sha256 hash of each BaseVM. This will be used for integrity verification. by having the sha256 hash of each base VM you will be able to check the hash prior to deployments. this will confirm the base VMs haven't been modified prior to application. </h4>
